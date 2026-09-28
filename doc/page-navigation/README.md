@@ -2,7 +2,7 @@
 
 负责人：田瑞淼（2315302527，计科五班）。对应 [Issue #7](https://github.com/cohesivepuma/zijin_soft_work/issues/7)。
 
-本次实际启动 Django 服务，使用浏览器访问 **11 个代表性页面**，保存 **12 张页面截图**（含移动端菜单），完成 **18 条点击或搜索表单跳转检查**。页面均返回 HTTP 200；本地 CSS/JS 等资源无失败响应，浏览器未捕获 JavaScript 异常。每个结论的原始记录见 [路由及渲染证据](route-evidence.json) 和 [浏览器证据](browser-evidence.json)。
+本次实际启动 Django 服务，使用浏览器访问 **11 个代表性页面**，保存 **12 张页面截图**（含移动端菜单），完成 **18 条点击或搜索表单跳转检查**。页面均返回 HTTP 200；浏览器采集到的本地 CSS/JS 等资源无失败响应，未捕获 JavaScript 异常；另行检查发现站点图标 `/favicon.ico` 返回 404。每个结论的原始记录见 [路由及渲染证据](route-evidence.json) 和 [浏览器证据](browser-evidence.json)。
 
 ## 1. 版本、输入与运行范围
 
@@ -131,6 +131,7 @@
 
 已知边界：
 
+- 原模板引用 `/favicon.ico`，但当前基线服务返回 404。浏览器自动图标请求未出现在 Playwright 页面资源事件中，因此另用显式 HTTP GET 核验，结果保存在 `explicit_asset_probes`；`failed_local_resources` 只表示已采集的页面资源事件，不代表图标可用。本任务记录该缺失，不修改应用源码。
 - 外部域名 `resource.lylinux.net` 的 GitHub Star/Fork 徽章请求报 `net::ERR_NETWORK_ACCESS_DENIED`，截图保留了图片替代文字；这两项失败已记录在 `external_request_failures`，不属于博客本地资源失败。没有据此宣称所有互联网链接可用。
 - 登录、注册、找回密码完成了页面展示和链接跳转验证；未提交真实注册、密码找回或 OAuth 授权，没有发送邮件。测试作者使用不可登录密码，仓库中没有账号密码。
 - 未配置 Cloudflare 凭据，原插件按自身逻辑禁用；本次没有验证 CDN 清缓存。

@@ -23,7 +23,7 @@ const paths = Object.fromEntries(pages.map(([id, , url]) => [id, url]));
     locale: 'zh-CN', colorScheme: 'light', reducedMotion: 'reduce' });
   const page = await context.newPage();
   page.setDefaultTimeout(15000);
-  const requests = [], errors = [], externalFailures = [];
+  const requests = [], errors = [], externalFailures = [], explicitAssetProbes = [];
   page.on('response', r => {
     if (r.url().startsWith(origin)) requests.push({ url: r.url().slice(origin.length),
       status: r.status(), type: r.request().resourceType() });
@@ -36,6 +36,10 @@ const paths = Object.fromEntries(pages.map(([id, , url]) => [id, url]));
   const shots = [], transitions = [];
   fs.mkdirSync(path.join(out, 'screenshots'), { recursive: true });
   try {
+    // Chrome's automatic favicon request is not always surfaced as a page event.
+    const favicon = await context.request.get(origin + '/favicon.ico');
+    explicitAssetProbes.push({ path: '/favicon.ico', status: favicon.status(),
+      checked_at: new Date().toISOString(), method: 'explicit HTTP GET' });
     for (const [id, label, url] of pages) {
       const response = await page.goto(origin + url, { waitUntil: 'networkidle' });
       assert.equal(response.status(), 200, url);
@@ -121,6 +125,7 @@ const paths = Object.fromEntries(pages.map(([id, , url]) => [id, url]));
       captured_at: new Date().toISOString(), screenshots: shots, transitions,
       failed_local_resources: failedResources, browser_errors: [...new Set(errors)],
       external_request_failures: [...new Map(externalFailures.map(r => [r.url, r])).values()],
+      explicit_asset_probes: explicitAssetProbes,
       local_requests: [...new Map(requests.map(r => [r.url, r])).values()] };
     fs.writeFileSync(path.join(out, 'browser-evidence.json'), JSON.stringify(evidence, null, 2) + '\n');
     await browser.close();
