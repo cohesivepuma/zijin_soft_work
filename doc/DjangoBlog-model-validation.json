@@ -1,0 +1,23 @@
+{
+  "commit": "0b253735ff1a86f3940e55286052e31d35d7d680",
+  "verification": "static analysis; no database connection, no upstream code execution",
+  "concrete_model_count": 13,
+  "migration_count": 20,
+  "source_migration_differences": [],
+  "foreign_key_count": 9,
+  "many_to_many_count": 1,
+  "effective_field_count": 123,
+  "framework_inherited_fields_from_project_migration": 13,
+  "diagram_relationship_coverage": "passed",
+  "edge_class_intersections": "none",
+  "edge_anchors_on_class_boundaries": "passed",
+  "drawio_class_count": 15,
+  "drawio_association_count": 10,
+  "drawio_inheritance_count": 4,
+  "png_size": [
+    5000,
+    3960
+  ],
+  "text_fit": "passed",
+  "xml": "passed"
+}
