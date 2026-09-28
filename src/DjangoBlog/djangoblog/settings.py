@@ -303,6 +303,8 @@ if os.environ.get("DJANGO_REDIS_URL"):
 SITE_ID = 1
 BAIDU_NOTIFY_URL = os.environ.get('DJANGO_BAIDU_NOTIFY_URL') \
                    or 'http://data.zz.baidu.com/urls?site=https://www.lylinux.net&token=1uAOGrMsUm5syDGn'
+# Local demo imports must not announce example.com content to an external index.
+DISABLE_SPIDER_NOTIFY = env_to_bool('DJANGO_DISABLE_SPIDER_NOTIFY', False)
 
 # Email:
 EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
