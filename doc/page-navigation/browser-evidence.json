@@ -1,0 +1,474 @@
+{
+  "origin": "http://127.0.0.1:8765",
+  "browser": "154.0.8037.57",
+  "captured_at": "2026-09-28T05:28:09.641Z",
+  "screenshots": [
+    {
+      "id": "home",
+      "page": "首页",
+      "path": "/",
+      "status": 200,
+      "title": "软件工程团队实践",
+      "screenshot": "screenshots/home.png",
+      "viewport": "1440 × 960",
+      "article_cards": 6,
+      "stylesheets": [
+        "/static/blog/fonts/open-sans.css",
+        "/static/pygments/default.css",
+        "/static/blog/dist/css/main-O2BVLqTd.css",
+        "/static/article_recommendation/static/article_recommendation/css/recommendation.css"
+      ]
+    },
+    {
+      "id": "category",
+      "page": "分类",
+      "path": "/category/xu-qiu-yu-she-ji.html",
+      "status": 200,
+      "title": "软件工程团队实践",
+      "screenshot": "screenshots/category.png",
+      "viewport": "1440 × 960",
+      "article_cards": 2,
+      "stylesheets": [
+        "/static/blog/fonts/open-sans.css",
+        "/static/pygments/default.css",
+        "/static/blog/dist/css/main-O2BVLqTd.css",
+        "/static/article_recommendation/static/article_recommendation/css/recommendation.css"
+      ]
+    },
+    {
+      "id": "tag",
+      "page": "标签",
+      "path": "/tag/yong-hu-gu-shi.html",
+      "status": 200,
+      "title": "软件工程团队实践",
+      "screenshot": "screenshots/tag.png",
+      "viewport": "1440 × 960",
+      "article_cards": 1,
+      "stylesheets": [
+        "/static/blog/fonts/open-sans.css",
+        "/static/pygments/default.css",
+        "/static/blog/dist/css/main-O2BVLqTd.css",
+        "/static/article_recommendation/static/article_recommendation/css/recommendation.css"
+      ]
+    },
+    {
+      "id": "article",
+      "page": "文章详情",
+      "path": "/article/2026/9/28/1.html",
+      "status": 200,
+      "title": "从用户故事写出可验收的需求 | 软件工程团队实践",
+      "screenshot": "screenshots/article.png",
+      "viewport": "1440 × 960",
+      "article_cards": null,
+      "stylesheets": [
+        "/static/blog/fonts/open-sans.css",
+        "/static/pygments/default.css",
+        "/static/blog/dist/css/main-O2BVLqTd.css",
+        "/static/article_recommendation/static/article_recommendation/css/recommendation.css",
+        "/static/blog/css/oauth_style.css"
+      ]
+    },
+    {
+      "id": "author",
+      "page": "作者",
+      "path": "/author/page_audit.html",
+      "status": 200,
+      "title": "软件工程团队实践",
+      "screenshot": "screenshots/author.png",
+      "viewport": "1440 × 960",
+      "article_cards": 6,
+      "stylesheets": [
+        "/static/blog/fonts/open-sans.css",
+        "/static/pygments/default.css",
+        "/static/blog/dist/css/main-O2BVLqTd.css",
+        "/static/article_recommendation/static/article_recommendation/css/recommendation.css"
+      ]
+    },
+    {
+      "id": "archives",
+      "page": "归档",
+      "path": "/archives.html",
+      "status": 200,
+      "title": "文章归档 | 软件工程团队实践",
+      "screenshot": "screenshots/archives.png",
+      "viewport": "1440 × 960",
+      "article_cards": null,
+      "stylesheets": [
+        "/static/blog/fonts/open-sans.css",
+        "/static/pygments/default.css",
+        "/static/blog/dist/css/main-O2BVLqTd.css",
+        "/static/article_recommendation/static/article_recommendation/css/recommendation.css"
+      ]
+    },
+    {
+      "id": "links",
+      "page": "友情链接",
+      "path": "/links.html",
+      "status": 200,
+      "title": "友情链接 | 软件工程团队实践",
+      "screenshot": "screenshots/links.png",
+      "viewport": "1440 × 960",
+      "article_cards": null,
+      "stylesheets": [
+        "/static/blog/fonts/open-sans.css",
+        "/static/pygments/default.css",
+        "/static/blog/dist/css/main-O2BVLqTd.css",
+        "/static/article_recommendation/static/article_recommendation/css/recommendation.css"
+      ]
+    },
+    {
+      "id": "search",
+      "page": "搜索",
+      "path": "/search?q=需求",
+      "status": 200,
+      "title": "搜索：需求 | 软件工程团队实践",
+      "screenshot": "screenshots/search.png",
+      "viewport": "1440 × 960",
+      "article_cards": 1,
+      "stylesheets": [
+        "/static/blog/fonts/open-sans.css",
+        "/static/pygments/default.css",
+        "/static/blog/dist/css/main-O2BVLqTd.css",
+        "/static/article_recommendation/static/article_recommendation/css/recommendation.css"
+      ]
+    },
+    {
+      "id": "login",
+      "page": "登录",
+      "path": "/login/",
+      "status": 200,
+      "title": "软件工程团队实践 | Sign in",
+      "screenshot": "screenshots/login.png",
+      "viewport": "1440 × 960",
+      "article_cards": null,
+      "stylesheets": [
+        "/static/blog/dist/css/main-O2BVLqTd.css",
+        "/static/blog/css/oauth_style.css"
+      ]
+    },
+    {
+      "id": "register",
+      "page": "注册",
+      "path": "/register/",
+      "status": 200,
+      "title": "软件工程团队实践 | 创建账号",
+      "screenshot": "screenshots/register.png",
+      "viewport": "1440 × 960",
+      "article_cards": null,
+      "stylesheets": [
+        "/static/blog/dist/css/main-O2BVLqTd.css"
+      ]
+    },
+    {
+      "id": "forget",
+      "page": "找回密码",
+      "path": "/forget_password/",
+      "status": 200,
+      "title": "软件工程团队实践 | 忘记密码",
+      "screenshot": "screenshots/forget.png",
+      "viewport": "1440 × 960",
+      "article_cards": null,
+      "stylesheets": [
+        "/static/blog/dist/css/main-O2BVLqTd.css"
+      ]
+    },
+    {
+      "id": "mobile-menu",
+      "page": "移动端首页菜单",
+      "path": "/",
+      "screenshot": "screenshots/mobile-menu.png",
+      "viewport": "390 × 844"
+    }
+  ],
+  "transitions": [
+    {
+      "from": "home",
+      "to": "category",
+      "label": "桌面导航分类",
+      "source": "/",
+      "href": "/category/xu-qiu-yu-she-ji.html",
+      "destination": "/category/xu-qiu-yu-she-ji.html",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "home",
+      "to": "tag",
+      "label": "文章标签 / 侧栏标签",
+      "source": "/",
+      "href": "/tag/yong-hu-gu-shi.html",
+      "destination": "/tag/yong-hu-gu-shi.html",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "home",
+      "to": "article",
+      "label": "文章标题",
+      "source": "/",
+      "href": "/article/2026/9/28/1.html",
+      "destination": "/article/2026/9/28/1.html",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "category",
+      "to": "article",
+      "label": "分类列表标题",
+      "source": "/category/xu-qiu-yu-she-ji.html",
+      "href": "/article/2026/9/28/1.html",
+      "destination": "/article/2026/9/28/1.html",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "tag",
+      "to": "article",
+      "label": "标签列表标题",
+      "source": "/tag/yong-hu-gu-shi.html",
+      "href": "/article/2026/9/28/1.html",
+      "destination": "/article/2026/9/28/1.html",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "home",
+      "to": "archives",
+      "label": "导航归档",
+      "source": "/",
+      "href": "/archives.html",
+      "destination": "/archives.html",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "archives",
+      "to": "article",
+      "label": "归档中的文章标题",
+      "source": "/archives.html",
+      "href": "/article/2026/9/28/1.html",
+      "destination": "/article/2026/9/28/1.html",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "article",
+      "to": "category",
+      "label": "详情分类",
+      "source": "/article/2026/9/28/1.html",
+      "href": "/category/xu-qiu-yu-she-ji.html",
+      "destination": "/category/xu-qiu-yu-she-ji.html",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "article",
+      "to": "tag",
+      "label": "详情标签",
+      "source": "/article/2026/9/28/1.html",
+      "href": "/tag/yong-hu-gu-shi.html",
+      "destination": "/tag/yong-hu-gu-shi.html",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "article",
+      "to": "home",
+      "label": "站点标志返回首页",
+      "source": "/article/2026/9/28/1.html",
+      "href": "/",
+      "destination": "/",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "home",
+      "to": "login",
+      "label": "侧栏登录入口",
+      "source": "/",
+      "href": "/login/",
+      "destination": "/login/",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "login",
+      "to": "register",
+      "label": "创建账号",
+      "source": "/login/",
+      "href": "/register/",
+      "destination": "/register/",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "register",
+      "to": "login",
+      "label": "已有账号登录",
+      "source": "/register/",
+      "href": "/login/",
+      "destination": "/login/",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "login",
+      "to": "forget",
+      "label": "找回密码",
+      "source": "/login/",
+      "href": "/forget_password/",
+      "destination": "/forget_password/",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "login",
+      "to": "home",
+      "label": "返回首页",
+      "source": "/login/",
+      "href": "/",
+      "destination": "/",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "home",
+      "to": "search",
+      "label": "搜索框输入需求并回车",
+      "destination": "/search?q=需求",
+      "method": "GET form submit",
+      "passed": true
+    },
+    {
+      "from": "search",
+      "to": "article",
+      "label": "搜索结果标题",
+      "destination": "/article/2026/9/28/1.html",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "home",
+      "to": "category",
+      "label": "移动端展开菜单后点击分类",
+      "destination": "/category/xu-qiu-yu-she-ji.html",
+      "viewport": "390 × 844",
+      "method": "browser click",
+      "passed": true
+    }
+  ],
+  "failed_local_resources": [],
+  "browser_errors": [],
+  "external_request_failures": [
+    {
+      "url": "https://resource.lylinux.net/img.shields.io/github/forks/liangliangyy/djangoblog.svg?style=social&label=Fork",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "url": "https://resource.lylinux.net/img.shields.io/github/stars/liangliangyy/djangoblog.svg?style=social&label=Star",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    }
+  ],
+  "local_requests": [
+    {
+      "url": "/",
+      "status": 200,
+      "type": "document"
+    },
+    {
+      "url": "/static/blog/dist/css/main-O2BVLqTd.css",
+      "status": 200,
+      "type": "stylesheet"
+    },
+    {
+      "url": "/static/article_recommendation/static/article_recommendation/css/recommendation.css",
+      "status": 200,
+      "type": "stylesheet"
+    },
+    {
+      "url": "/static/blog/fonts/open-sans.css",
+      "status": 200,
+      "type": "stylesheet"
+    },
+    {
+      "url": "/static/pygments/default.css",
+      "status": 200,
+      "type": "stylesheet"
+    },
+    {
+      "url": "/static/blog/js/mathjax-loader.js",
+      "status": 200,
+      "type": "script"
+    },
+    {
+      "url": "/static/article_recommendation/static/article_recommendation/js/recommendation.js",
+      "status": 200,
+      "type": "script"
+    },
+    {
+      "url": "/static/blog/dist/js/main-D8ugGE-1.js",
+      "status": 200,
+      "type": "script"
+    },
+    {
+      "url": "/static/blog/fonts/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-muw.woff2",
+      "status": 200,
+      "type": "font"
+    },
+    {
+      "url": "/category/xu-qiu-yu-she-ji.html",
+      "status": 200,
+      "type": "xhr"
+    },
+    {
+      "url": "/tag/yong-hu-gu-shi.html",
+      "status": 200,
+      "type": "xhr"
+    },
+    {
+      "url": "/article/2026/9/28/1.html",
+      "status": 200,
+      "type": "xhr"
+    },
+    {
+      "url": "/static/blog/css/oauth_style.css",
+      "status": 200,
+      "type": "stylesheet"
+    },
+    {
+      "url": "/author/page_audit.html",
+      "status": 200,
+      "type": "document"
+    },
+    {
+      "url": "/archives.html",
+      "status": 200,
+      "type": "document"
+    },
+    {
+      "url": "/links.html",
+      "status": 200,
+      "type": "document"
+    },
+    {
+      "url": "/search?q=%E9%9C%80%E6%B1%82",
+      "status": 200,
+      "type": "document"
+    },
+    {
+      "url": "/login/",
+      "status": 200,
+      "type": "document"
+    },
+    {
+      "url": "/register/",
+      "status": 200,
+      "type": "document"
+    },
+    {
+      "url": "/forget_password/",
+      "status": 200,
+      "type": "xhr"
+    }
+  ]
+}

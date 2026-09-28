@@ -1,0 +1,2591 @@
+{
+  "source_commit": "d18916fe6141fcd846a47f9e169bcd56ed88c01e",
+  "python": "3.12.4",
+  "django": "5.2.17",
+  "platform": "Windows",
+  "database": "isolated SQLite",
+  "data": {
+    "task": "①",
+    "pull_request": 12,
+    "commit": "d886ca5da0ceb442da8ad3e3d0608156d2072225",
+    "path": "src/DjangoBlog/blog/management/commands/load_theme_data.py",
+    "sha256": "5fbd3b5db6b4fdb4b06cae18e73ee250212101fb3929bb5dea25d875f41c0fcc",
+    "articles": 6,
+    "extra_articles": 0
+  },
+  "pages": [
+    {
+      "id": "home",
+      "page": "首页",
+      "path": "/",
+      "status": 200,
+      "route_name": "blog:index",
+      "view": "blog.views.IndexView",
+      "templates": [
+        "blog/article_index.html",
+        "share_layout/base.html",
+        "plugins/css_includes.html",
+        "share_layout/nav.html",
+        "blog/tags/article_info.html",
+        "blog/tags/sidebar.html",
+        "share_layout/footer.html",
+        "plugins/js_includes.html"
+      ],
+      "title": "软件工程团队实践",
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "#main"
+        },
+        {
+          "text": "软件工程团队实践 需求 · 协作 · 测试 · 交付",
+          "href": "/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "协作与实现",
+          "href": "/category/xie-zuo-yu-shi-xian.html"
+        },
+        {
+          "text": "测试与交付",
+          "href": "/category/ce-shi-yu-jiao-fu.html"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "协作与实现",
+          "href": "/category/xie-zuo-yu-shi-xian.html"
+        },
+        {
+          "text": "测试与交付",
+          "href": "/category/ce-shi-yu-jiao-fu.html"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用户故事",
+          "href": "/tag/yong-hu-gu-shi.html"
+        },
+        {
+          "text": "需求评审",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "数据建模",
+          "href": "/tag/shu-ju-jian-mo.html"
+        },
+        {
+          "text": "需求评审",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "协作与实现",
+          "href": "/category/xie-zuo-yu-shi-xian.html"
+        },
+        {
+          "text": "用小步提交管理团队协作",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "Git协作",
+          "href": "/tag/gitxie-zuo.html"
+        },
+        {
+          "text": "代码评审",
+          "href": "/tag/dai-ma-ping-shen.html"
+        },
+        {
+          "text": "协作与实现",
+          "href": "/category/xie-zuo-yu-shi-xian.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "Git协作",
+          "href": "/tag/gitxie-zuo.html"
+        },
+        {
+          "text": "代码评审",
+          "href": "/tag/dai-ma-ping-shen.html"
+        },
+        {
+          "text": "测试与交付",
+          "href": "/category/ce-shi-yu-jiao-fu.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "持续集成",
+          "href": "/tag/chi-xu-ji-cheng.html"
+        },
+        {
+          "text": "自动化测试",
+          "href": "/tag/zi-dong-hua-ce-shi.html"
+        },
+        {
+          "text": "测试与交付",
+          "href": "/category/ce-shi-yu-jiao-fu.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "持续集成",
+          "href": "/tag/chi-xu-ji-cheng.html"
+        },
+        {
+          "text": "自动化测试",
+          "href": "/tag/zi-dong-hua-ce-shi.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 0 阅读量",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 0 阅读量",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 0 阅读量",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 0 阅读量",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 0 阅读量",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 0 阅读量",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "Git协作 2",
+          "href": "/tag/gitxie-zuo.html"
+        },
+        {
+          "text": "代码评审 2",
+          "href": "/tag/dai-ma-ping-shen.html"
+        },
+        {
+          "text": "持续集成 2",
+          "href": "/tag/chi-xu-ji-cheng.html"
+        },
+        {
+          "text": "自动化测试 2",
+          "href": "/tag/zi-dong-hua-ce-shi.html"
+        },
+        {
+          "text": "需求评审 2",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "数据建模 1",
+          "href": "/tag/shu-ju-jian-mo.html"
+        },
+        {
+          "text": "用户故事 1",
+          "href": "/tag/yong-hu-gu-shi.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 2026-09-01",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 2026-09-02",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 2026-09-03",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 2026-09-04",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 2026-09-05",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 2026-09-06",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "管理站点",
+          "href": "/admin/"
+        },
+        {
+          "text": "登录",
+          "href": "/login/"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 0 阅读量",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 0 阅读量",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 0 阅读量",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 0 阅读量",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 0 阅读量",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 0 阅读量",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "Git协作 2",
+          "href": "/tag/gitxie-zuo.html"
+        },
+        {
+          "text": "代码评审 2",
+          "href": "/tag/dai-ma-ping-shen.html"
+        },
+        {
+          "text": "持续集成 2",
+          "href": "/tag/chi-xu-ji-cheng.html"
+        },
+        {
+          "text": "自动化测试 2",
+          "href": "/tag/zi-dong-hua-ce-shi.html"
+        },
+        {
+          "text": "需求评审 2",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "数据建模 1",
+          "href": "/tag/shu-ju-jian-mo.html"
+        },
+        {
+          "text": "用户故事 1",
+          "href": "/tag/yong-hu-gu-shi.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 2026-09-01",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 2026-09-02",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 2026-09-03",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 2026-09-04",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 2026-09-05",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 2026-09-06",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "管理站点",
+          "href": "/admin/"
+        },
+        {
+          "text": "登录",
+          "href": "/login/"
+        },
+        {
+          "text": "软件工程团队实践",
+          "href": "/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "RSS",
+          "href": "/feed"
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "/feed"
+        }
+      ],
+      "forms": [
+        {
+          "action": "/search",
+          "method": "get"
+        },
+        {
+          "action": "/search",
+          "method": "get"
+        }
+      ]
+    },
+    {
+      "id": "category",
+      "page": "分类",
+      "path": "/category/xu-qiu-yu-she-ji.html",
+      "status": 200,
+      "route_name": "blog:category_detail",
+      "view": "blog.views.CategoryDetailView",
+      "templates": [
+        "blog/article_index.html",
+        "share_layout/base.html",
+        "plugins/css_includes.html",
+        "share_layout/nav.html",
+        "blog/tags/article_info.html",
+        "blog/tags/sidebar.html",
+        "share_layout/footer.html",
+        "plugins/js_includes.html"
+      ],
+      "title": "软件工程团队实践",
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "#main"
+        },
+        {
+          "text": "软件工程团队实践 需求 · 协作 · 测试 · 交付",
+          "href": "/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "协作与实现",
+          "href": "/category/xie-zuo-yu-shi-xian.html"
+        },
+        {
+          "text": "测试与交付",
+          "href": "/category/ce-shi-yu-jiao-fu.html"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "协作与实现",
+          "href": "/category/xie-zuo-yu-shi-xian.html"
+        },
+        {
+          "text": "测试与交付",
+          "href": "/category/ce-shi-yu-jiao-fu.html"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用户故事",
+          "href": "/tag/yong-hu-gu-shi.html"
+        },
+        {
+          "text": "需求评审",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "数据建模",
+          "href": "/tag/shu-ju-jian-mo.html"
+        },
+        {
+          "text": "需求评审",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 0 阅读量",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 0 阅读量",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 0 阅读量",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 0 阅读量",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 0 阅读量",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 0 阅读量",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "Git协作 2",
+          "href": "/tag/gitxie-zuo.html"
+        },
+        {
+          "text": "代码评审 2",
+          "href": "/tag/dai-ma-ping-shen.html"
+        },
+        {
+          "text": "持续集成 2",
+          "href": "/tag/chi-xu-ji-cheng.html"
+        },
+        {
+          "text": "自动化测试 2",
+          "href": "/tag/zi-dong-hua-ce-shi.html"
+        },
+        {
+          "text": "需求评审 2",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "数据建模 1",
+          "href": "/tag/shu-ju-jian-mo.html"
+        },
+        {
+          "text": "用户故事 1",
+          "href": "/tag/yong-hu-gu-shi.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 2026-09-01",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 2026-09-02",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 2026-09-03",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 2026-09-04",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 2026-09-05",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 2026-09-06",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "管理站点",
+          "href": "/admin/"
+        },
+        {
+          "text": "登录",
+          "href": "/login/"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 0 阅读量",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 0 阅读量",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 0 阅读量",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 0 阅读量",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 0 阅读量",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 0 阅读量",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "Git协作 2",
+          "href": "/tag/gitxie-zuo.html"
+        },
+        {
+          "text": "代码评审 2",
+          "href": "/tag/dai-ma-ping-shen.html"
+        },
+        {
+          "text": "持续集成 2",
+          "href": "/tag/chi-xu-ji-cheng.html"
+        },
+        {
+          "text": "自动化测试 2",
+          "href": "/tag/zi-dong-hua-ce-shi.html"
+        },
+        {
+          "text": "需求评审 2",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "数据建模 1",
+          "href": "/tag/shu-ju-jian-mo.html"
+        },
+        {
+          "text": "用户故事 1",
+          "href": "/tag/yong-hu-gu-shi.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 2026-09-01",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 2026-09-02",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 2026-09-03",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 2026-09-04",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 2026-09-05",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 2026-09-06",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "管理站点",
+          "href": "/admin/"
+        },
+        {
+          "text": "登录",
+          "href": "/login/"
+        },
+        {
+          "text": "软件工程团队实践",
+          "href": "/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "RSS",
+          "href": "/feed"
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "/feed"
+        }
+      ],
+      "forms": [
+        {
+          "action": "/search",
+          "method": "get"
+        },
+        {
+          "action": "/search",
+          "method": "get"
+        }
+      ]
+    },
+    {
+      "id": "tag",
+      "page": "标签",
+      "path": "/tag/yong-hu-gu-shi.html",
+      "status": 200,
+      "route_name": "blog:tag_detail",
+      "view": "blog.views.TagDetailView",
+      "templates": [
+        "blog/article_index.html",
+        "share_layout/base.html",
+        "plugins/css_includes.html",
+        "share_layout/nav.html",
+        "blog/tags/article_info.html",
+        "blog/tags/sidebar.html",
+        "share_layout/footer.html",
+        "plugins/js_includes.html"
+      ],
+      "title": "软件工程团队实践",
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "#main"
+        },
+        {
+          "text": "软件工程团队实践 需求 · 协作 · 测试 · 交付",
+          "href": "/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "协作与实现",
+          "href": "/category/xie-zuo-yu-shi-xian.html"
+        },
+        {
+          "text": "测试与交付",
+          "href": "/category/ce-shi-yu-jiao-fu.html"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "协作与实现",
+          "href": "/category/xie-zuo-yu-shi-xian.html"
+        },
+        {
+          "text": "测试与交付",
+          "href": "/category/ce-shi-yu-jiao-fu.html"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用户故事",
+          "href": "/tag/yong-hu-gu-shi.html"
+        },
+        {
+          "text": "需求评审",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 0 阅读量",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 0 阅读量",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 0 阅读量",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 0 阅读量",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 0 阅读量",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 0 阅读量",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "Git协作 2",
+          "href": "/tag/gitxie-zuo.html"
+        },
+        {
+          "text": "代码评审 2",
+          "href": "/tag/dai-ma-ping-shen.html"
+        },
+        {
+          "text": "持续集成 2",
+          "href": "/tag/chi-xu-ji-cheng.html"
+        },
+        {
+          "text": "自动化测试 2",
+          "href": "/tag/zi-dong-hua-ce-shi.html"
+        },
+        {
+          "text": "需求评审 2",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "数据建模 1",
+          "href": "/tag/shu-ju-jian-mo.html"
+        },
+        {
+          "text": "用户故事 1",
+          "href": "/tag/yong-hu-gu-shi.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 2026-09-01",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 2026-09-02",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 2026-09-03",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 2026-09-04",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 2026-09-05",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 2026-09-06",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "管理站点",
+          "href": "/admin/"
+        },
+        {
+          "text": "登录",
+          "href": "/login/"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 0 阅读量",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 0 阅读量",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 0 阅读量",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 0 阅读量",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 0 阅读量",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 0 阅读量",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "Git协作 2",
+          "href": "/tag/gitxie-zuo.html"
+        },
+        {
+          "text": "代码评审 2",
+          "href": "/tag/dai-ma-ping-shen.html"
+        },
+        {
+          "text": "持续集成 2",
+          "href": "/tag/chi-xu-ji-cheng.html"
+        },
+        {
+          "text": "自动化测试 2",
+          "href": "/tag/zi-dong-hua-ce-shi.html"
+        },
+        {
+          "text": "需求评审 2",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "数据建模 1",
+          "href": "/tag/shu-ju-jian-mo.html"
+        },
+        {
+          "text": "用户故事 1",
+          "href": "/tag/yong-hu-gu-shi.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 2026-09-01",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 2026-09-02",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 2026-09-03",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 2026-09-04",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 2026-09-05",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 2026-09-06",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "管理站点",
+          "href": "/admin/"
+        },
+        {
+          "text": "登录",
+          "href": "/login/"
+        },
+        {
+          "text": "软件工程团队实践",
+          "href": "/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "RSS",
+          "href": "/feed"
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "/feed"
+        }
+      ],
+      "forms": [
+        {
+          "action": "/search",
+          "method": "get"
+        },
+        {
+          "action": "/search",
+          "method": "get"
+        }
+      ]
+    },
+    {
+      "id": "article",
+      "page": "文章详情",
+      "path": "/article/2026/9/28/1.html",
+      "status": 200,
+      "route_name": "blog:detailbyid",
+      "view": "blog.views.ArticleDetailView",
+      "templates": [
+        "blog/article_detail.html",
+        "share_layout/base.html",
+        "plugins/css_includes.html",
+        "share_layout/nav.html",
+        "blog/tags/breadcrumb.html",
+        "plugins/article_recommendation/bottom_widget.html",
+        "comments/tags/comment_list_modern.html",
+        "oauth/oauth_applications.html",
+        "blog/tags/sidebar.html",
+        "share_layout/footer.html",
+        "plugins/js_includes.html"
+      ],
+      "title": "从用户故事写出可验收的需求 | 软件工程团队实践",
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "#main"
+        },
+        {
+          "text": "软件工程团队实践 需求 · 协作 · 测试 · 交付",
+          "href": "/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "协作与实现",
+          "href": "/category/xie-zuo-yu-shi-xian.html"
+        },
+        {
+          "text": "测试与交付",
+          "href": "/category/ce-shi-yu-jiao-fu.html"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "协作与实现",
+          "href": "/category/xie-zuo-yu-shi-xian.html"
+        },
+        {
+          "text": "测试与交付",
+          "href": "/category/ce-shi-yu-jiao-fu.html"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "软件工程团队实践",
+          "href": "/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "用户故事",
+          "href": "/tag/yong-hu-gu-shi.html"
+        },
+        {
+          "text": "需求评审",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "上一篇 用领域概念梳理博客数据模型",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 需求与设计 09-02",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 协作与实现 09-03",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 协作与实现 09-04",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 测试与交付 09-05",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 测试与交付 09-06",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "登录",
+          "href": "/login/?next=/article/2026/9/28/1.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 0 阅读量",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 0 阅读量",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 0 阅读量",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 0 阅读量",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 0 阅读量",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 0 阅读量",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "Git协作 2",
+          "href": "/tag/gitxie-zuo.html"
+        },
+        {
+          "text": "代码评审 2",
+          "href": "/tag/dai-ma-ping-shen.html"
+        },
+        {
+          "text": "持续集成 2",
+          "href": "/tag/chi-xu-ji-cheng.html"
+        },
+        {
+          "text": "自动化测试 2",
+          "href": "/tag/zi-dong-hua-ce-shi.html"
+        },
+        {
+          "text": "需求评审 2",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "数据建模 1",
+          "href": "/tag/shu-ju-jian-mo.html"
+        },
+        {
+          "text": "用户故事 1",
+          "href": "/tag/yong-hu-gu-shi.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 2026-09-01",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 2026-09-02",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 2026-09-03",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 2026-09-04",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 2026-09-05",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 2026-09-06",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "管理站点",
+          "href": "/admin/"
+        },
+        {
+          "text": "登录",
+          "href": "/login/"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 0 阅读量",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 0 阅读量",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 0 阅读量",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 0 阅读量",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 0 阅读量",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 0 阅读量",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "Git协作 2",
+          "href": "/tag/gitxie-zuo.html"
+        },
+        {
+          "text": "代码评审 2",
+          "href": "/tag/dai-ma-ping-shen.html"
+        },
+        {
+          "text": "持续集成 2",
+          "href": "/tag/chi-xu-ji-cheng.html"
+        },
+        {
+          "text": "自动化测试 2",
+          "href": "/tag/zi-dong-hua-ce-shi.html"
+        },
+        {
+          "text": "需求评审 2",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "数据建模 1",
+          "href": "/tag/shu-ju-jian-mo.html"
+        },
+        {
+          "text": "用户故事 1",
+          "href": "/tag/yong-hu-gu-shi.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 2026-09-01",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 2026-09-02",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 2026-09-03",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 2026-09-04",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 2026-09-05",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 2026-09-06",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "管理站点",
+          "href": "/admin/"
+        },
+        {
+          "text": "登录",
+          "href": "/login/"
+        },
+        {
+          "text": "软件工程团队实践",
+          "href": "/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "RSS",
+          "href": "/feed"
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "/feed"
+        }
+      ],
+      "forms": [
+        {
+          "action": "/search",
+          "method": "get"
+        },
+        {
+          "action": "/search",
+          "method": "get"
+        }
+      ]
+    },
+    {
+      "id": "author",
+      "page": "作者",
+      "path": "/author/page_audit.html",
+      "status": 200,
+      "route_name": "blog:author_detail",
+      "view": "blog.views.AuthorDetailView",
+      "templates": [
+        "blog/article_index.html",
+        "share_layout/base.html",
+        "plugins/css_includes.html",
+        "share_layout/nav.html",
+        "blog/tags/article_info.html",
+        "blog/tags/sidebar.html",
+        "share_layout/footer.html",
+        "plugins/js_includes.html"
+      ],
+      "title": "软件工程团队实践",
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "#main"
+        },
+        {
+          "text": "软件工程团队实践 需求 · 协作 · 测试 · 交付",
+          "href": "/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "协作与实现",
+          "href": "/category/xie-zuo-yu-shi-xian.html"
+        },
+        {
+          "text": "测试与交付",
+          "href": "/category/ce-shi-yu-jiao-fu.html"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "协作与实现",
+          "href": "/category/xie-zuo-yu-shi-xian.html"
+        },
+        {
+          "text": "测试与交付",
+          "href": "/category/ce-shi-yu-jiao-fu.html"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用户故事",
+          "href": "/tag/yong-hu-gu-shi.html"
+        },
+        {
+          "text": "需求评审",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "数据建模",
+          "href": "/tag/shu-ju-jian-mo.html"
+        },
+        {
+          "text": "需求评审",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "协作与实现",
+          "href": "/category/xie-zuo-yu-shi-xian.html"
+        },
+        {
+          "text": "用小步提交管理团队协作",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "Git协作",
+          "href": "/tag/gitxie-zuo.html"
+        },
+        {
+          "text": "代码评审",
+          "href": "/tag/dai-ma-ping-shen.html"
+        },
+        {
+          "text": "协作与实现",
+          "href": "/category/xie-zuo-yu-shi-xian.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "Git协作",
+          "href": "/tag/gitxie-zuo.html"
+        },
+        {
+          "text": "代码评审",
+          "href": "/tag/dai-ma-ping-shen.html"
+        },
+        {
+          "text": "测试与交付",
+          "href": "/category/ce-shi-yu-jiao-fu.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "持续集成",
+          "href": "/tag/chi-xu-ji-cheng.html"
+        },
+        {
+          "text": "自动化测试",
+          "href": "/tag/zi-dong-hua-ce-shi.html"
+        },
+        {
+          "text": "测试与交付",
+          "href": "/category/ce-shi-yu-jiao-fu.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "持续集成",
+          "href": "/tag/chi-xu-ji-cheng.html"
+        },
+        {
+          "text": "自动化测试",
+          "href": "/tag/zi-dong-hua-ce-shi.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 0 阅读量",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 0 阅读量",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 0 阅读量",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 0 阅读量",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 0 阅读量",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 0 阅读量",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "Git协作 2",
+          "href": "/tag/gitxie-zuo.html"
+        },
+        {
+          "text": "代码评审 2",
+          "href": "/tag/dai-ma-ping-shen.html"
+        },
+        {
+          "text": "持续集成 2",
+          "href": "/tag/chi-xu-ji-cheng.html"
+        },
+        {
+          "text": "自动化测试 2",
+          "href": "/tag/zi-dong-hua-ce-shi.html"
+        },
+        {
+          "text": "需求评审 2",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "数据建模 1",
+          "href": "/tag/shu-ju-jian-mo.html"
+        },
+        {
+          "text": "用户故事 1",
+          "href": "/tag/yong-hu-gu-shi.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 2026-09-01",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 2026-09-02",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 2026-09-03",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 2026-09-04",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 2026-09-05",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 2026-09-06",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "管理站点",
+          "href": "/admin/"
+        },
+        {
+          "text": "登录",
+          "href": "/login/"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 0 阅读量",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 0 阅读量",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 0 阅读量",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 0 阅读量",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 0 阅读量",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 0 阅读量",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "Git协作 2",
+          "href": "/tag/gitxie-zuo.html"
+        },
+        {
+          "text": "代码评审 2",
+          "href": "/tag/dai-ma-ping-shen.html"
+        },
+        {
+          "text": "持续集成 2",
+          "href": "/tag/chi-xu-ji-cheng.html"
+        },
+        {
+          "text": "自动化测试 2",
+          "href": "/tag/zi-dong-hua-ce-shi.html"
+        },
+        {
+          "text": "需求评审 2",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "数据建模 1",
+          "href": "/tag/shu-ju-jian-mo.html"
+        },
+        {
+          "text": "用户故事 1",
+          "href": "/tag/yong-hu-gu-shi.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 2026-09-01",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 2026-09-02",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 2026-09-03",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 2026-09-04",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 2026-09-05",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 2026-09-06",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "管理站点",
+          "href": "/admin/"
+        },
+        {
+          "text": "登录",
+          "href": "/login/"
+        },
+        {
+          "text": "软件工程团队实践",
+          "href": "/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "RSS",
+          "href": "/feed"
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "/feed"
+        }
+      ],
+      "forms": [
+        {
+          "action": "/search",
+          "method": "get"
+        },
+        {
+          "action": "/search",
+          "method": "get"
+        }
+      ]
+    },
+    {
+      "id": "archives",
+      "page": "归档",
+      "path": "/archives.html",
+      "status": 200,
+      "route_name": "blog:archives",
+      "view": "blog.views.ArchivesView",
+      "templates": [
+        "blog/article_archives.html",
+        "share_layout/base.html",
+        "plugins/css_includes.html",
+        "share_layout/nav.html",
+        "blog/tags/sidebar.html",
+        "share_layout/footer.html",
+        "plugins/js_includes.html"
+      ],
+      "title": "文章归档 | 软件工程团队实践",
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "#main"
+        },
+        {
+          "text": "软件工程团队实践 需求 · 协作 · 测试 · 交付",
+          "href": "/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "协作与实现",
+          "href": "/category/xie-zuo-yu-shi-xian.html"
+        },
+        {
+          "text": "测试与交付",
+          "href": "/category/ce-shi-yu-jiao-fu.html"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "协作与实现",
+          "href": "/category/xie-zuo-yu-shi-xian.html"
+        },
+        {
+          "text": "测试与交付",
+          "href": "/category/ce-shi-yu-jiao-fu.html"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "从用户故事写出可验收的需求",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 1 阅读量",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 0 阅读量",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 0 阅读量",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 0 阅读量",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 0 阅读量",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 0 阅读量",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "Git协作 2",
+          "href": "/tag/gitxie-zuo.html"
+        },
+        {
+          "text": "代码评审 2",
+          "href": "/tag/dai-ma-ping-shen.html"
+        },
+        {
+          "text": "持续集成 2",
+          "href": "/tag/chi-xu-ji-cheng.html"
+        },
+        {
+          "text": "自动化测试 2",
+          "href": "/tag/zi-dong-hua-ce-shi.html"
+        },
+        {
+          "text": "需求评审 2",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "数据建模 1",
+          "href": "/tag/shu-ju-jian-mo.html"
+        },
+        {
+          "text": "用户故事 1",
+          "href": "/tag/yong-hu-gu-shi.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 2026-09-01",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 2026-09-02",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 2026-09-03",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 2026-09-04",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 2026-09-05",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 2026-09-06",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "管理站点",
+          "href": "/admin/"
+        },
+        {
+          "text": "登录",
+          "href": "/login/"
+        },
+        {
+          "text": "软件工程团队实践",
+          "href": "/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "RSS",
+          "href": "/feed"
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "/feed"
+        }
+      ],
+      "forms": [
+        {
+          "action": "/search",
+          "method": "get"
+        },
+        {
+          "action": "/search",
+          "method": "get"
+        }
+      ]
+    },
+    {
+      "id": "links",
+      "page": "友情链接",
+      "path": "/links.html",
+      "status": 200,
+      "route_name": "blog:links",
+      "view": "blog.views.LinkListView",
+      "templates": [
+        "blog/links_list.html",
+        "share_layout/base.html",
+        "plugins/css_includes.html",
+        "share_layout/nav.html",
+        "blog/tags/sidebar.html",
+        "share_layout/footer.html",
+        "plugins/js_includes.html"
+      ],
+      "title": "友情链接 | 软件工程团队实践",
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "#main"
+        },
+        {
+          "text": "软件工程团队实践 需求 · 协作 · 测试 · 交付",
+          "href": "/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "协作与实现",
+          "href": "/category/xie-zuo-yu-shi-xian.html"
+        },
+        {
+          "text": "测试与交付",
+          "href": "/category/ce-shi-yu-jiao-fu.html"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "协作与实现",
+          "href": "/category/xie-zuo-yu-shi-xian.html"
+        },
+        {
+          "text": "测试与交付",
+          "href": "/category/ce-shi-yu-jiao-fu.html"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 1 阅读量",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 0 阅读量",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 0 阅读量",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 0 阅读量",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 0 阅读量",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 0 阅读量",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "Git协作 2",
+          "href": "/tag/gitxie-zuo.html"
+        },
+        {
+          "text": "代码评审 2",
+          "href": "/tag/dai-ma-ping-shen.html"
+        },
+        {
+          "text": "持续集成 2",
+          "href": "/tag/chi-xu-ji-cheng.html"
+        },
+        {
+          "text": "自动化测试 2",
+          "href": "/tag/zi-dong-hua-ce-shi.html"
+        },
+        {
+          "text": "需求评审 2",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "数据建模 1",
+          "href": "/tag/shu-ju-jian-mo.html"
+        },
+        {
+          "text": "用户故事 1",
+          "href": "/tag/yong-hu-gu-shi.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 2026-09-01",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 2026-09-02",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 2026-09-03",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 2026-09-04",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 2026-09-05",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 2026-09-06",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "管理站点",
+          "href": "/admin/"
+        },
+        {
+          "text": "登录",
+          "href": "/login/"
+        },
+        {
+          "text": "软件工程团队实践",
+          "href": "/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "RSS",
+          "href": "/feed"
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "/feed"
+        }
+      ],
+      "forms": [
+        {
+          "action": "/search",
+          "method": "get"
+        },
+        {
+          "action": "/search",
+          "method": "get"
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "page": "搜索",
+      "path": "/search?q=需求",
+      "status": 200,
+      "route_name": "search",
+      "view": "haystack.views.search_view",
+      "templates": [
+        "search/search.html",
+        "share_layout/base.html",
+        "plugins/css_includes.html",
+        "share_layout/nav.html",
+        "blog/tags/article_info.html",
+        "blog/tags/sidebar.html",
+        "share_layout/footer.html",
+        "plugins/js_includes.html"
+      ],
+      "title": "搜索：需求 | 软件工程团队实践",
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "#main"
+        },
+        {
+          "text": "软件工程团队实践 需求 · 协作 · 测试 · 交付",
+          "href": "/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "协作与实现",
+          "href": "/category/xie-zuo-yu-shi-xian.html"
+        },
+        {
+          "text": "测试与交付",
+          "href": "/category/ce-shi-yu-jiao-fu.html"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "协作与实现",
+          "href": "/category/xie-zuo-yu-shi-xian.html"
+        },
+        {
+          "text": "测试与交付",
+          "href": "/category/ce-shi-yu-jiao-fu.html"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "需求与设计",
+          "href": "/category/xu-qiu-yu-she-ji.html"
+        },
+        {
+          "text": "从用户故事写出可验收的 需求",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用户故事",
+          "href": "/tag/yong-hu-gu-shi.html"
+        },
+        {
+          "text": "需求评审",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 1 阅读量",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 0 阅读量",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 0 阅读量",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 0 阅读量",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 0 阅读量",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 0 阅读量",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "Git协作 2",
+          "href": "/tag/gitxie-zuo.html"
+        },
+        {
+          "text": "代码评审 2",
+          "href": "/tag/dai-ma-ping-shen.html"
+        },
+        {
+          "text": "持续集成 2",
+          "href": "/tag/chi-xu-ji-cheng.html"
+        },
+        {
+          "text": "自动化测试 2",
+          "href": "/tag/zi-dong-hua-ce-shi.html"
+        },
+        {
+          "text": "需求评审 2",
+          "href": "/tag/xu-qiu-ping-shen.html"
+        },
+        {
+          "text": "数据建模 1",
+          "href": "/tag/shu-ju-jian-mo.html"
+        },
+        {
+          "text": "用户故事 1",
+          "href": "/tag/yong-hu-gu-shi.html"
+        },
+        {
+          "text": "从用户故事写出可验收的需求 2026-09-01",
+          "href": "/article/2026/9/28/1.html"
+        },
+        {
+          "text": "用领域概念梳理博客数据模型 2026-09-02",
+          "href": "/article/2026/9/28/2.html"
+        },
+        {
+          "text": "用小步提交管理团队协作 2026-09-03",
+          "href": "/article/2026/9/28/3.html"
+        },
+        {
+          "text": "代码评审先看行为再看样式 2026-09-04",
+          "href": "/article/2026/9/28/4.html"
+        },
+        {
+          "text": "为博客页面建立回归检查清单 2026-09-05",
+          "href": "/article/2026/9/28/5.html"
+        },
+        {
+          "text": "上线前验证迁移与内容导入 2026-09-06",
+          "href": "/article/2026/9/28/6.html"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "管理站点",
+          "href": "/admin/"
+        },
+        {
+          "text": "登录",
+          "href": "/login/"
+        },
+        {
+          "text": "软件工程团队实践",
+          "href": "/"
+        },
+        {
+          "text": "首页",
+          "href": "/"
+        },
+        {
+          "text": "归档",
+          "href": "/archives.html"
+        },
+        {
+          "text": "工具站",
+          "href": "https://tools.lylinux.net/"
+        },
+        {
+          "text": "RSS",
+          "href": "/feed"
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "https://github.com/liangliangyy/DjangoBlog"
+        },
+        {
+          "text": "",
+          "href": "/feed"
+        }
+      ],
+      "forms": [
+        {
+          "action": "/search",
+          "method": "get"
+        },
+        {
+          "action": "/search",
+          "method": "get"
+        }
+      ]
+    },
+    {
+      "id": "login",
+      "page": "登录",
+      "path": "/login/",
+      "status": 200,
+      "route_name": "account:login",
+      "view": "accounts.views.LoginView",
+      "templates": [
+        "account/login.html",
+        "share_layout/base_account.html",
+        "oauth/oauth_applications.html"
+      ],
+      "title": "软件工程团队实践 | Sign in",
+      "links": [
+        {
+          "text": "软",
+          "href": "/"
+        },
+        {
+          "text": "忘记密码?",
+          "href": "/forget_password/"
+        },
+        {
+          "text": "创建账号",
+          "href": "/register/"
+        },
+        {
+          "text": "Home Page",
+          "href": "/"
+        }
+      ],
+      "forms": [
+        {
+          "action": "/login/",
+          "method": "post"
+        }
+      ]
+    },
+    {
+      "id": "register",
+      "page": "注册",
+      "path": "/register/",
+      "status": 200,
+      "route_name": "account:register",
+      "view": "accounts.views.RegisterView",
+      "templates": [
+        "account/registration_form.html",
+        "share_layout/base_account.html"
+      ],
+      "title": "软件工程团队实践 | 创建账号",
+      "links": [
+        {
+          "text": "软",
+          "href": "/"
+        },
+        {
+          "text": "Sign In",
+          "href": "/login/"
+        }
+      ],
+      "forms": [
+        {
+          "action": "/register/",
+          "method": "post"
+        }
+      ]
+    },
+    {
+      "id": "forget",
+      "page": "找回密码",
+      "path": "/forget_password/",
+      "status": 200,
+      "route_name": "account:forget_password",
+      "view": "accounts.views.ForgetPasswordView",
+      "templates": [
+        "account/forget_password.html",
+        "share_layout/base_account.html"
+      ],
+      "title": "软件工程团队实践 | 忘记密码",
+      "links": [
+        {
+          "text": "Home Page",
+          "href": "/"
+        },
+        {
+          "text": "Sign In",
+          "href": "/login/"
+        }
+      ],
+      "forms": [
+        {
+          "action": "/forget_password/",
+          "method": "post"
+        }
+      ]
+    }
+  ]
+}
