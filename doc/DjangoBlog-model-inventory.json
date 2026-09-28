@@ -1,0 +1,4581 @@
+{
+  "repository": "https://github.com/liangliangyy/DjangoBlog",
+  "commit": "0b253735ff1a86f3940e55286052e31d35d7d680",
+  "analysis_date": "2026-09-15",
+  "scope": [
+    "accounts",
+    "blog",
+    "comments",
+    "oauth",
+    "servermanager"
+  ],
+  "concrete_models": {
+    "BlogUser": {
+      "name": "BlogUser",
+      "app": "accounts",
+      "bases": [
+        "AbstractUser"
+      ],
+      "source": "accounts/models.py",
+      "line": 11,
+      "declared_fields": {
+        "nickname": {
+          "max_length": 100,
+          "blank": true,
+          "field_type": "CharField",
+          "source": "accounts/models.py",
+          "line": 12,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "accounts/models.py",
+          "line": 13,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "accounts/models.py",
+          "line": 14,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "source": {
+          "max_length": 100,
+          "blank": true,
+          "field_type": "CharField",
+          "source": "accounts/models.py",
+          "line": 15,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "meta": {
+        "ordering": [
+          "-id"
+        ],
+        "verbose_name": "_('user')",
+        "verbose_name_plural": "verbose_name",
+        "get_latest_by": "id"
+      },
+      "fields": {
+        "id": {
+          "auto_created": true,
+          "primary_key": true,
+          "serialize": false,
+          "verbose_name": "ID",
+          "field_type": "BigAutoField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 21,
+          "null": false,
+          "blank": false,
+          "unique": false
+        },
+        "password": {
+          "max_length": 128,
+          "verbose_name": "password",
+          "field_type": "CharField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 22,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_login": {
+          "blank": true,
+          "null": true,
+          "verbose_name": "last login",
+          "field_type": "DateTimeField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 23,
+          "unique": false,
+          "primary_key": false
+        },
+        "is_superuser": {
+          "default": false,
+          "help_text": "Designates that this user has all permissions without explicitly assigning them.",
+          "verbose_name": "superuser status",
+          "field_type": "BooleanField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 24,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "username": {
+          "error_messages": {
+            "unique": "A user with that username already exists."
+          },
+          "help_text": "Required. 150 characters or fewer. Letters, digits and @/./+/-/_ only.",
+          "max_length": 150,
+          "unique": true,
+          "validators": [
+            "django.contrib.auth.validators.UnicodeUsernameValidator()"
+          ],
+          "verbose_name": "username",
+          "field_type": "CharField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 25,
+          "null": false,
+          "blank": false,
+          "primary_key": false
+        },
+        "first_name": {
+          "blank": true,
+          "max_length": 150,
+          "verbose_name": "first name",
+          "field_type": "CharField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 26,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_name": {
+          "blank": true,
+          "max_length": 150,
+          "verbose_name": "last name",
+          "field_type": "CharField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 27,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "email": {
+          "blank": true,
+          "max_length": 254,
+          "verbose_name": "email address",
+          "field_type": "EmailField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 28,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "is_staff": {
+          "default": false,
+          "help_text": "Designates whether the user can log into this admin site.",
+          "verbose_name": "staff status",
+          "field_type": "BooleanField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 29,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "is_active": {
+          "default": true,
+          "help_text": "Designates whether this user should be treated as active. Unselect this instead of deleting accounts.",
+          "verbose_name": "active",
+          "field_type": "BooleanField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 30,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "date_joined": {
+          "default": "django.utils.timezone.now",
+          "verbose_name": "date joined",
+          "field_type": "DateTimeField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 31,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "groups": {
+          "blank": true,
+          "help_text": "The groups this user belongs to. A user will get all permissions granted to each of their groups.",
+          "related_name": "user_set",
+          "related_query_name": "user",
+          "to": "auth.group",
+          "verbose_name": "groups",
+          "field_type": "ManyToManyField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 36,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "user_permissions": {
+          "blank": true,
+          "help_text": "Specific permissions for this user.",
+          "related_name": "user_set",
+          "related_query_name": "user",
+          "to": "auth.permission",
+          "verbose_name": "user permissions",
+          "field_type": "ManyToManyField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 37,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "nickname": {
+          "max_length": 100,
+          "blank": true,
+          "field_type": "CharField",
+          "source": "accounts/models.py",
+          "line": 12,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "accounts/models.py",
+          "line": 13,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "accounts/models.py",
+          "line": 14,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "source": {
+          "max_length": 100,
+          "blank": true,
+          "field_type": "CharField",
+          "source": "accounts/models.py",
+          "line": 15,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "table": "accounts_bloguser",
+      "migration_fields": {
+        "id": {
+          "auto_created": true,
+          "primary_key": true,
+          "serialize": false,
+          "verbose_name": "ID",
+          "field_type": "BigAutoField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 21,
+          "null": false,
+          "blank": false,
+          "unique": false
+        },
+        "password": {
+          "max_length": 128,
+          "verbose_name": "password",
+          "field_type": "CharField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 22,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_login": {
+          "blank": true,
+          "null": true,
+          "verbose_name": "last login",
+          "field_type": "DateTimeField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 23,
+          "unique": false,
+          "primary_key": false
+        },
+        "is_superuser": {
+          "default": false,
+          "help_text": "Designates that this user has all permissions without explicitly assigning them.",
+          "verbose_name": "superuser status",
+          "field_type": "BooleanField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 24,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "username": {
+          "error_messages": {
+            "unique": "A user with that username already exists."
+          },
+          "help_text": "Required. 150 characters or fewer. Letters, digits and @/./+/-/_ only.",
+          "max_length": 150,
+          "unique": true,
+          "validators": [
+            "django.contrib.auth.validators.UnicodeUsernameValidator()"
+          ],
+          "verbose_name": "username",
+          "field_type": "CharField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 25,
+          "null": false,
+          "blank": false,
+          "primary_key": false
+        },
+        "first_name": {
+          "blank": true,
+          "max_length": 150,
+          "verbose_name": "first name",
+          "field_type": "CharField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 26,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_name": {
+          "blank": true,
+          "max_length": 150,
+          "verbose_name": "last name",
+          "field_type": "CharField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 27,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "email": {
+          "blank": true,
+          "max_length": 254,
+          "verbose_name": "email address",
+          "field_type": "EmailField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 28,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "is_staff": {
+          "default": false,
+          "help_text": "Designates whether the user can log into this admin site.",
+          "verbose_name": "staff status",
+          "field_type": "BooleanField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 29,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "is_active": {
+          "default": true,
+          "help_text": "Designates whether this user should be treated as active. Unselect this instead of deleting accounts.",
+          "verbose_name": "active",
+          "field_type": "BooleanField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 30,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "date_joined": {
+          "default": "django.utils.timezone.now",
+          "verbose_name": "date joined",
+          "field_type": "DateTimeField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 31,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "nickname": {
+          "blank": true,
+          "max_length": 100,
+          "verbose_name": "nick name",
+          "field_type": "CharField",
+          "source": "accounts/migrations/0002_alter_bloguser_options_remove_bloguser_created_time_and_more.py",
+          "line": 39,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "source": {
+          "blank": true,
+          "max_length": 100,
+          "verbose_name": "create source",
+          "field_type": "CharField",
+          "source": "accounts/migrations/0002_alter_bloguser_options_remove_bloguser_created_time_and_more.py",
+          "line": 44,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "groups": {
+          "blank": true,
+          "help_text": "The groups this user belongs to. A user will get all permissions granted to each of their groups.",
+          "related_name": "user_set",
+          "related_query_name": "user",
+          "to": "auth.group",
+          "verbose_name": "groups",
+          "field_type": "ManyToManyField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 36,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "user_permissions": {
+          "blank": true,
+          "help_text": "Specific permissions for this user.",
+          "related_name": "user_set",
+          "related_query_name": "user",
+          "to": "auth.permission",
+          "verbose_name": "user permissions",
+          "field_type": "ManyToManyField",
+          "source": "accounts/migrations/0001_initial.py",
+          "line": 37,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "default": "django.utils.timezone.now",
+          "verbose_name": "creation time",
+          "field_type": "DateTimeField",
+          "source": "accounts/migrations/0002_alter_bloguser_options_remove_bloguser_created_time_and_more.py",
+          "line": 29,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "default": "django.utils.timezone.now",
+          "verbose_name": "last modify time",
+          "field_type": "DateTimeField",
+          "source": "accounts/migrations/0002_alter_bloguser_options_remove_bloguser_created_time_and_more.py",
+          "line": 34,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "migration_options": {
+        "verbose_name": "user",
+        "verbose_name_plural": "user",
+        "ordering": [
+          "-id"
+        ],
+        "get_latest_by": "id"
+      },
+      "migration_indexes": []
+    },
+    "Article": {
+      "name": "Article",
+      "app": "blog",
+      "bases": [
+        "BaseModel"
+      ],
+      "source": "blog/models.py",
+      "line": 62,
+      "declared_fields": {
+        "title": {
+          "max_length": 200,
+          "unique": true,
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 76,
+          "null": false,
+          "blank": false,
+          "primary_key": false
+        },
+        "body": {
+          "field_type": "MDTextField",
+          "source": "blog/models.py",
+          "line": 77,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "pub_time": {
+          "blank": false,
+          "null": false,
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "blog/models.py",
+          "line": 78,
+          "unique": false,
+          "primary_key": false
+        },
+        "status": {
+          "max_length": 1,
+          "choices": "STATUS_CHOICES",
+          "default": "p",
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 80,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "comment_status": {
+          "max_length": 1,
+          "choices": "COMMENT_STATUS",
+          "default": "o",
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 85,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "type": {
+          "max_length": 1,
+          "choices": "TYPE",
+          "default": "a",
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 90,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "views": {
+          "default": 0,
+          "field_type": "PositiveIntegerField",
+          "source": "blog/models.py",
+          "line": 91,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "author": {
+          "verbose_name": "_('author')",
+          "blank": false,
+          "null": false,
+          "on_delete": "models.CASCADE",
+          "field_type": "ForeignKey",
+          "source": "blog/models.py",
+          "line": 92,
+          "to": "settings.AUTH_USER_MODEL",
+          "unique": false,
+          "primary_key": false
+        },
+        "article_order": {
+          "blank": false,
+          "null": false,
+          "default": 0,
+          "field_type": "IntegerField",
+          "source": "blog/models.py",
+          "line": 98,
+          "unique": false,
+          "primary_key": false
+        },
+        "show_toc": {
+          "blank": false,
+          "null": false,
+          "default": false,
+          "field_type": "BooleanField",
+          "source": "blog/models.py",
+          "line": 100,
+          "unique": false,
+          "primary_key": false
+        },
+        "category": {
+          "verbose_name": "_('category')",
+          "on_delete": "models.CASCADE",
+          "blank": false,
+          "null": false,
+          "field_type": "ForeignKey",
+          "source": "blog/models.py",
+          "line": 101,
+          "to": "Category",
+          "unique": false,
+          "primary_key": false
+        },
+        "tags": {
+          "verbose_name": "_('tag')",
+          "blank": true,
+          "field_type": "ManyToManyField",
+          "source": "blog/models.py",
+          "line": 107,
+          "to": "Tag",
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "meta": {
+        "ordering": [
+          "-article_order",
+          "-pub_time"
+        ],
+        "verbose_name": "_('article')",
+        "verbose_name_plural": "verbose_name",
+        "get_latest_by": "id",
+        "indexes": [
+          "models.Index(fields=['type', 'status', '-pub_time'], name='idx_type_status_pub')",
+          "models.Index(fields=['status', '-views'], name='idx_status_views')",
+          "models.Index(fields=['author', 'status', 'type'], name='idx_author_status_type')",
+          "models.Index(fields=['category', 'status'], name='idx_category_status')"
+        ]
+      },
+      "fields": {
+        "id": {
+          "primary_key": true,
+          "field_type": "AutoField",
+          "source": "blog/models.py",
+          "line": 30,
+          "null": false,
+          "blank": false,
+          "unique": false
+        },
+        "creation_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "blog/models.py",
+          "line": 31,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "blog/models.py",
+          "line": 32,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "title": {
+          "max_length": 200,
+          "unique": true,
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 76,
+          "null": false,
+          "blank": false,
+          "primary_key": false
+        },
+        "body": {
+          "field_type": "MDTextField",
+          "source": "blog/models.py",
+          "line": 77,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "pub_time": {
+          "blank": false,
+          "null": false,
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "blog/models.py",
+          "line": 78,
+          "unique": false,
+          "primary_key": false
+        },
+        "status": {
+          "max_length": 1,
+          "choices": "STATUS_CHOICES",
+          "default": "p",
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 80,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "comment_status": {
+          "max_length": 1,
+          "choices": "COMMENT_STATUS",
+          "default": "o",
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 85,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "type": {
+          "max_length": 1,
+          "choices": "TYPE",
+          "default": "a",
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 90,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "views": {
+          "default": 0,
+          "field_type": "PositiveIntegerField",
+          "source": "blog/models.py",
+          "line": 91,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "author": {
+          "verbose_name": "_('author')",
+          "blank": false,
+          "null": false,
+          "on_delete": "models.CASCADE",
+          "field_type": "ForeignKey",
+          "source": "blog/models.py",
+          "line": 92,
+          "to": "settings.AUTH_USER_MODEL",
+          "unique": false,
+          "primary_key": false
+        },
+        "article_order": {
+          "blank": false,
+          "null": false,
+          "default": 0,
+          "field_type": "IntegerField",
+          "source": "blog/models.py",
+          "line": 98,
+          "unique": false,
+          "primary_key": false
+        },
+        "show_toc": {
+          "blank": false,
+          "null": false,
+          "default": false,
+          "field_type": "BooleanField",
+          "source": "blog/models.py",
+          "line": 100,
+          "unique": false,
+          "primary_key": false
+        },
+        "category": {
+          "verbose_name": "_('category')",
+          "on_delete": "models.CASCADE",
+          "blank": false,
+          "null": false,
+          "field_type": "ForeignKey",
+          "source": "blog/models.py",
+          "line": 101,
+          "to": "Category",
+          "unique": false,
+          "primary_key": false
+        },
+        "tags": {
+          "verbose_name": "_('tag')",
+          "blank": true,
+          "field_type": "ManyToManyField",
+          "source": "blog/models.py",
+          "line": 107,
+          "to": "Tag",
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "table": "blog_article",
+      "migration_fields": {
+        "id": {
+          "primary_key": true,
+          "serialize": false,
+          "field_type": "AutoField",
+          "source": "blog/migrations/0001_initial.py",
+          "line": 114,
+          "null": false,
+          "blank": false,
+          "unique": false
+        },
+        "title": {
+          "max_length": 200,
+          "unique": true,
+          "verbose_name": "title",
+          "field_type": "CharField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 158,
+          "null": false,
+          "blank": false,
+          "primary_key": false
+        },
+        "body": {
+          "verbose_name": "body",
+          "field_type": "MDTextField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 123,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "pub_time": {
+          "default": "django.utils.timezone.now",
+          "verbose_name": "publish time",
+          "field_type": "DateTimeField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 138,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "status": {
+          "choices": [
+            [
+              "d",
+              "Draft"
+            ],
+            [
+              "p",
+              "Published"
+            ]
+          ],
+          "default": "p",
+          "max_length": 1,
+          "verbose_name": "status",
+          "field_type": "CharField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 148,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "comment_status": {
+          "choices": [
+            [
+              "o",
+              "Open"
+            ],
+            [
+              "c",
+              "Close"
+            ]
+          ],
+          "default": "o",
+          "max_length": 1,
+          "verbose_name": "comment status",
+          "field_type": "CharField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 133,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "type": {
+          "choices": [
+            [
+              "a",
+              "Article"
+            ],
+            [
+              "p",
+              "Page"
+            ]
+          ],
+          "default": "a",
+          "max_length": 1,
+          "verbose_name": "type",
+          "field_type": "CharField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 163,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "views": {
+          "default": 0,
+          "verbose_name": "views",
+          "field_type": "PositiveIntegerField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 168,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "article_order": {
+          "default": 0,
+          "verbose_name": "order",
+          "field_type": "IntegerField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 113,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "show_toc": {
+          "default": false,
+          "verbose_name": "show toc",
+          "field_type": "BooleanField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 143,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "author": {
+          "on_delete": "django.db.models.deletion.CASCADE",
+          "to": "settings.AUTH_USER_MODEL",
+          "verbose_name": "author",
+          "field_type": "ForeignKey",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 118,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "category": {
+          "on_delete": "django.db.models.deletion.CASCADE",
+          "to": "blog.category",
+          "verbose_name": "category",
+          "field_type": "ForeignKey",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 128,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "tags": {
+          "blank": true,
+          "to": "blog.tag",
+          "verbose_name": "tag",
+          "field_type": "ManyToManyField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 153,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "default": "django.utils.timezone.now",
+          "verbose_name": "creation time",
+          "field_type": "DateTimeField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 73,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "default": "django.utils.timezone.now",
+          "verbose_name": "modify time",
+          "field_type": "DateTimeField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 78,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "migration_options": {
+        "verbose_name": "article",
+        "verbose_name_plural": "article",
+        "ordering": [
+          "-article_order",
+          "-pub_time"
+        ],
+        "get_latest_by": "id"
+      },
+      "migration_indexes": [
+        {
+          "fields": [
+            "type",
+            "status",
+            "-pub_time"
+          ],
+          "name": "idx_type_status_pub"
+        },
+        {
+          "fields": [
+            "status",
+            "-views"
+          ],
+          "name": "idx_status_views"
+        },
+        {
+          "fields": [
+            "author",
+            "status",
+            "type"
+          ],
+          "name": "idx_author_status_type"
+        },
+        {
+          "fields": [
+            "category",
+            "status"
+          ],
+          "name": "idx_category_status"
+        }
+      ]
+    },
+    "Category": {
+      "name": "Category",
+      "app": "blog",
+      "bases": [
+        "BaseModel"
+      ],
+      "source": "blog/models.py",
+      "line": 191,
+      "declared_fields": {
+        "name": {
+          "max_length": 30,
+          "unique": true,
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 193,
+          "null": false,
+          "blank": false,
+          "primary_key": false
+        },
+        "parent_category": {
+          "verbose_name": "_('parent category')",
+          "blank": true,
+          "null": true,
+          "on_delete": "models.CASCADE",
+          "field_type": "ForeignKey",
+          "source": "blog/models.py",
+          "line": 194,
+          "to": "self",
+          "unique": false,
+          "primary_key": false
+        },
+        "slug": {
+          "default": "no-slug",
+          "max_length": 60,
+          "blank": true,
+          "field_type": "SlugField",
+          "source": "blog/models.py",
+          "line": 200,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "index": {
+          "default": 0,
+          "verbose_name": "_('index')",
+          "field_type": "IntegerField",
+          "source": "blog/models.py",
+          "line": 201,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "meta": {
+        "ordering": [
+          "-index"
+        ],
+        "verbose_name": "_('category')",
+        "verbose_name_plural": "verbose_name"
+      },
+      "fields": {
+        "id": {
+          "primary_key": true,
+          "field_type": "AutoField",
+          "source": "blog/models.py",
+          "line": 30,
+          "null": false,
+          "blank": false,
+          "unique": false
+        },
+        "creation_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "blog/models.py",
+          "line": 31,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "blog/models.py",
+          "line": 32,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "name": {
+          "max_length": 30,
+          "unique": true,
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 193,
+          "null": false,
+          "blank": false,
+          "primary_key": false
+        },
+        "parent_category": {
+          "verbose_name": "_('parent category')",
+          "blank": true,
+          "null": true,
+          "on_delete": "models.CASCADE",
+          "field_type": "ForeignKey",
+          "source": "blog/models.py",
+          "line": 194,
+          "to": "self",
+          "unique": false,
+          "primary_key": false
+        },
+        "slug": {
+          "default": "no-slug",
+          "max_length": 60,
+          "blank": true,
+          "field_type": "SlugField",
+          "source": "blog/models.py",
+          "line": 200,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "index": {
+          "default": 0,
+          "verbose_name": "_('index')",
+          "field_type": "IntegerField",
+          "source": "blog/models.py",
+          "line": 201,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "table": "blog_category",
+      "migration_fields": {
+        "id": {
+          "primary_key": true,
+          "serialize": false,
+          "field_type": "AutoField",
+          "source": "blog/migrations/0001_initial.py",
+          "line": 97,
+          "null": false,
+          "blank": false,
+          "unique": false
+        },
+        "name": {
+          "max_length": 30,
+          "unique": true,
+          "verbose_name": "category name",
+          "field_type": "CharField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 233,
+          "null": false,
+          "blank": false,
+          "primary_key": false
+        },
+        "slug": {
+          "blank": true,
+          "default": "no-slug",
+          "max_length": 60,
+          "field_type": "SlugField",
+          "source": "blog/migrations/0001_initial.py",
+          "line": 101,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "index": {
+          "default": 0,
+          "verbose_name": "index",
+          "field_type": "IntegerField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 228,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "parent_category": {
+          "blank": true,
+          "null": true,
+          "on_delete": "django.db.models.deletion.CASCADE",
+          "to": "blog.category",
+          "verbose_name": "parent category",
+          "field_type": "ForeignKey",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 238,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "default": "django.utils.timezone.now",
+          "verbose_name": "creation time",
+          "field_type": "DateTimeField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 83,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "default": "django.utils.timezone.now",
+          "verbose_name": "modify time",
+          "field_type": "DateTimeField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 88,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "migration_options": {
+        "verbose_name": "category",
+        "verbose_name_plural": "category",
+        "ordering": [
+          "-index"
+        ]
+      },
+      "migration_indexes": []
+    },
+    "Tag": {
+      "name": "Tag",
+      "app": "blog",
+      "bases": [
+        "BaseModel"
+      ],
+      "source": "blog/models.py",
+      "line": 254,
+      "declared_fields": {
+        "name": {
+          "max_length": 30,
+          "unique": true,
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 256,
+          "null": false,
+          "blank": false,
+          "primary_key": false
+        },
+        "slug": {
+          "default": "no-slug",
+          "max_length": 60,
+          "blank": true,
+          "field_type": "SlugField",
+          "source": "blog/models.py",
+          "line": 257,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "meta": {
+        "ordering": [
+          "name"
+        ],
+        "verbose_name": "_('tag')",
+        "verbose_name_plural": "verbose_name"
+      },
+      "fields": {
+        "id": {
+          "primary_key": true,
+          "field_type": "AutoField",
+          "source": "blog/models.py",
+          "line": 30,
+          "null": false,
+          "blank": false,
+          "unique": false
+        },
+        "creation_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "blog/models.py",
+          "line": 31,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "blog/models.py",
+          "line": 32,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "name": {
+          "max_length": 30,
+          "unique": true,
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 256,
+          "null": false,
+          "blank": false,
+          "primary_key": false
+        },
+        "slug": {
+          "default": "no-slug",
+          "max_length": 60,
+          "blank": true,
+          "field_type": "SlugField",
+          "source": "blog/models.py",
+          "line": 257,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "table": "blog_tag",
+      "migration_fields": {
+        "id": {
+          "primary_key": true,
+          "serialize": false,
+          "field_type": "AutoField",
+          "source": "blog/migrations/0001_initial.py",
+          "line": 82,
+          "null": false,
+          "blank": false,
+          "unique": false
+        },
+        "name": {
+          "max_length": 30,
+          "unique": true,
+          "verbose_name": "tag name",
+          "field_type": "CharField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 298,
+          "null": false,
+          "blank": false,
+          "primary_key": false
+        },
+        "slug": {
+          "blank": true,
+          "default": "no-slug",
+          "max_length": 60,
+          "field_type": "SlugField",
+          "source": "blog/migrations/0001_initial.py",
+          "line": 86,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "default": "django.utils.timezone.now",
+          "verbose_name": "creation time",
+          "field_type": "DateTimeField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 103,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "default": "django.utils.timezone.now",
+          "verbose_name": "modify time",
+          "field_type": "DateTimeField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 108,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "migration_options": {
+        "verbose_name": "tag",
+        "verbose_name_plural": "tag",
+        "ordering": [
+          "name"
+        ]
+      },
+      "migration_indexes": []
+    },
+    "Links": {
+      "name": "Links",
+      "app": "blog",
+      "bases": [
+        "models.Model"
+      ],
+      "source": "blog/models.py",
+      "line": 275,
+      "declared_fields": {
+        "name": {
+          "max_length": 30,
+          "unique": true,
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 278,
+          "null": false,
+          "blank": false,
+          "primary_key": false
+        },
+        "link": {
+          "field_type": "URLField",
+          "source": "blog/models.py",
+          "line": 279,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "sequence": {
+          "unique": true,
+          "field_type": "IntegerField",
+          "source": "blog/models.py",
+          "line": 280,
+          "null": false,
+          "blank": false,
+          "primary_key": false
+        },
+        "is_enable": {
+          "default": true,
+          "blank": false,
+          "null": false,
+          "field_type": "BooleanField",
+          "source": "blog/models.py",
+          "line": 281,
+          "unique": false,
+          "primary_key": false
+        },
+        "show_type": {
+          "max_length": 1,
+          "choices": "LinkShowType.choices",
+          "default": "LinkShowType.I",
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 283,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "blog/models.py",
+          "line": 288,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_mod_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "blog/models.py",
+          "line": 289,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "meta": {
+        "ordering": [
+          "sequence"
+        ],
+        "verbose_name": "_('link')",
+        "verbose_name_plural": "verbose_name"
+      },
+      "fields": {
+        "id": {
+          "field_type": "BigAutoField",
+          "primary_key": true,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "source": "djangoblog/settings.py",
+          "line": 448
+        },
+        "name": {
+          "max_length": 30,
+          "unique": true,
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 278,
+          "null": false,
+          "blank": false,
+          "primary_key": false
+        },
+        "link": {
+          "field_type": "URLField",
+          "source": "blog/models.py",
+          "line": 279,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "sequence": {
+          "unique": true,
+          "field_type": "IntegerField",
+          "source": "blog/models.py",
+          "line": 280,
+          "null": false,
+          "blank": false,
+          "primary_key": false
+        },
+        "is_enable": {
+          "default": true,
+          "blank": false,
+          "null": false,
+          "field_type": "BooleanField",
+          "source": "blog/models.py",
+          "line": 281,
+          "unique": false,
+          "primary_key": false
+        },
+        "show_type": {
+          "max_length": 1,
+          "choices": "LinkShowType.choices",
+          "default": "LinkShowType.I",
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 283,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "blog/models.py",
+          "line": 288,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_mod_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "blog/models.py",
+          "line": 289,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "table": "blog_links",
+      "migration_fields": {
+        "id": {
+          "auto_created": true,
+          "primary_key": true,
+          "serialize": false,
+          "verbose_name": "ID",
+          "field_type": "BigAutoField",
+          "source": "blog/migrations/0001_initial.py",
+          "line": 47,
+          "null": false,
+          "blank": false,
+          "unique": false
+        },
+        "name": {
+          "max_length": 30,
+          "unique": true,
+          "verbose_name": "link name",
+          "field_type": "CharField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 258,
+          "null": false,
+          "blank": false,
+          "primary_key": false
+        },
+        "link": {
+          "verbose_name": "link",
+          "field_type": "URLField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 253,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "sequence": {
+          "unique": true,
+          "verbose_name": "order",
+          "field_type": "IntegerField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 263,
+          "null": false,
+          "blank": false,
+          "primary_key": false
+        },
+        "is_enable": {
+          "default": true,
+          "verbose_name": "is show",
+          "field_type": "BooleanField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 243,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "show_type": {
+          "choices": [
+            [
+              "i",
+              "index"
+            ],
+            [
+              "l",
+              "list"
+            ],
+            [
+              "p",
+              "post"
+            ],
+            [
+              "a",
+              "all"
+            ],
+            [
+              "s",
+              "slide"
+            ]
+          ],
+          "default": "i",
+          "max_length": 1,
+          "verbose_name": "show type",
+          "field_type": "CharField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 268,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_mod_time": {
+          "default": "django.utils.timezone.now",
+          "verbose_name": "modify time",
+          "field_type": "DateTimeField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 248,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "default": "django.utils.timezone.now",
+          "verbose_name": "creation time",
+          "field_type": "DateTimeField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 93,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "migration_options": {
+        "verbose_name": "link",
+        "verbose_name_plural": "link",
+        "ordering": [
+          "sequence"
+        ]
+      },
+      "migration_indexes": []
+    },
+    "SideBar": {
+      "name": "SideBar",
+      "app": "blog",
+      "bases": [
+        "models.Model"
+      ],
+      "source": "blog/models.py",
+      "line": 300,
+      "declared_fields": {
+        "name": {
+          "max_length": 100,
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 302,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "content": {
+          "field_type": "TextField",
+          "source": "blog/models.py",
+          "line": 303,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "sequence": {
+          "unique": true,
+          "field_type": "IntegerField",
+          "source": "blog/models.py",
+          "line": 304,
+          "null": false,
+          "blank": false,
+          "primary_key": false
+        },
+        "is_enable": {
+          "default": true,
+          "field_type": "BooleanField",
+          "source": "blog/models.py",
+          "line": 305,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "blog/models.py",
+          "line": 306,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_mod_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "blog/models.py",
+          "line": 307,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "meta": {
+        "ordering": [
+          "sequence"
+        ],
+        "verbose_name": "_('sidebar')",
+        "verbose_name_plural": "verbose_name"
+      },
+      "fields": {
+        "id": {
+          "field_type": "BigAutoField",
+          "primary_key": true,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "source": "djangoblog/settings.py",
+          "line": 448
+        },
+        "name": {
+          "max_length": 100,
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 302,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "content": {
+          "field_type": "TextField",
+          "source": "blog/models.py",
+          "line": 303,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "sequence": {
+          "unique": true,
+          "field_type": "IntegerField",
+          "source": "blog/models.py",
+          "line": 304,
+          "null": false,
+          "blank": false,
+          "primary_key": false
+        },
+        "is_enable": {
+          "default": true,
+          "field_type": "BooleanField",
+          "source": "blog/models.py",
+          "line": 305,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "blog/models.py",
+          "line": 306,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_mod_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "blog/models.py",
+          "line": 307,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "table": "blog_sidebar",
+      "migration_fields": {
+        "id": {
+          "auto_created": true,
+          "primary_key": true,
+          "serialize": false,
+          "verbose_name": "ID",
+          "field_type": "BigAutoField",
+          "source": "blog/migrations/0001_initial.py",
+          "line": 65,
+          "null": false,
+          "blank": false,
+          "unique": false
+        },
+        "name": {
+          "max_length": 100,
+          "verbose_name": "title",
+          "field_type": "CharField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 288,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "content": {
+          "verbose_name": "content",
+          "field_type": "TextField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 273,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "sequence": {
+          "unique": true,
+          "verbose_name": "order",
+          "field_type": "IntegerField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 293,
+          "null": false,
+          "blank": false,
+          "primary_key": false
+        },
+        "is_enable": {
+          "default": true,
+          "verbose_name": "is enable",
+          "field_type": "BooleanField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 278,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_mod_time": {
+          "default": "django.utils.timezone.now",
+          "verbose_name": "modify time",
+          "field_type": "DateTimeField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 283,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "default": "django.utils.timezone.now",
+          "verbose_name": "creation time",
+          "field_type": "DateTimeField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 98,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "migration_options": {
+        "verbose_name": "sidebar",
+        "verbose_name_plural": "sidebar",
+        "ordering": [
+          "sequence"
+        ]
+      },
+      "migration_indexes": []
+    },
+    "BlogSettings": {
+      "name": "BlogSettings",
+      "app": "blog",
+      "bases": [
+        "models.Model"
+      ],
+      "source": "blog/models.py",
+      "line": 318,
+      "declared_fields": {
+        "site_name": {
+          "max_length": 200,
+          "null": false,
+          "blank": false,
+          "default": "",
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 332,
+          "unique": false,
+          "primary_key": false
+        },
+        "site_description": {
+          "max_length": 1000,
+          "null": false,
+          "blank": false,
+          "default": "",
+          "field_type": "TextField",
+          "source": "blog/models.py",
+          "line": 338,
+          "unique": false,
+          "primary_key": false
+        },
+        "site_seo_description": {
+          "max_length": 1000,
+          "null": false,
+          "blank": false,
+          "default": "",
+          "field_type": "TextField",
+          "source": "blog/models.py",
+          "line": 344,
+          "unique": false,
+          "primary_key": false
+        },
+        "site_keywords": {
+          "max_length": 1000,
+          "null": false,
+          "blank": false,
+          "default": "",
+          "field_type": "TextField",
+          "source": "blog/models.py",
+          "line": 346,
+          "unique": false,
+          "primary_key": false
+        },
+        "article_sub_length": {
+          "default": 300,
+          "field_type": "IntegerField",
+          "source": "blog/models.py",
+          "line": 352,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "sidebar_article_count": {
+          "default": 10,
+          "field_type": "IntegerField",
+          "source": "blog/models.py",
+          "line": 353,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "sidebar_comment_count": {
+          "default": 5,
+          "field_type": "IntegerField",
+          "source": "blog/models.py",
+          "line": 354,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "article_comment_count": {
+          "default": 5,
+          "field_type": "IntegerField",
+          "source": "blog/models.py",
+          "line": 355,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "show_google_adsense": {
+          "default": false,
+          "field_type": "BooleanField",
+          "source": "blog/models.py",
+          "line": 356,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "google_adsense_codes": {
+          "max_length": 2000,
+          "null": true,
+          "blank": true,
+          "default": "",
+          "field_type": "TextField",
+          "source": "blog/models.py",
+          "line": 357,
+          "unique": false,
+          "primary_key": false
+        },
+        "open_site_comment": {
+          "default": true,
+          "field_type": "BooleanField",
+          "source": "blog/models.py",
+          "line": 359,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "color_scheme": {
+          "max_length": 20,
+          "choices": "COLOR_SCHEMES",
+          "default": "purple",
+          "help_text": "_('选择网站的主题配色方案')",
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 360,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "global_header": {
+          "null": true,
+          "blank": true,
+          "default": "",
+          "field_type": "TextField",
+          "source": "blog/models.py",
+          "line": 366,
+          "unique": false,
+          "primary_key": false
+        },
+        "global_footer": {
+          "null": true,
+          "blank": true,
+          "default": "",
+          "field_type": "TextField",
+          "source": "blog/models.py",
+          "line": 367,
+          "unique": false,
+          "primary_key": false
+        },
+        "beian_code": {
+          "max_length": 2000,
+          "null": true,
+          "blank": true,
+          "default": "",
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 368,
+          "unique": false,
+          "primary_key": false
+        },
+        "analytics_code": {
+          "max_length": 1000,
+          "null": false,
+          "blank": false,
+          "default": "",
+          "field_type": "TextField",
+          "source": "blog/models.py",
+          "line": 374,
+          "unique": false,
+          "primary_key": false
+        },
+        "show_gongan_code": {
+          "default": false,
+          "null": false,
+          "field_type": "BooleanField",
+          "source": "blog/models.py",
+          "line": 380,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "gongan_beiancode": {
+          "max_length": 2000,
+          "null": true,
+          "blank": true,
+          "default": "",
+          "field_type": "TextField",
+          "source": "blog/models.py",
+          "line": 382,
+          "unique": false,
+          "primary_key": false
+        },
+        "comment_need_review": {
+          "default": false,
+          "null": false,
+          "field_type": "BooleanField",
+          "source": "blog/models.py",
+          "line": 388,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "meta": {
+        "verbose_name": "_('Website configuration')",
+        "verbose_name_plural": "verbose_name"
+      },
+      "fields": {
+        "id": {
+          "field_type": "BigAutoField",
+          "primary_key": true,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "source": "djangoblog/settings.py",
+          "line": 448
+        },
+        "site_name": {
+          "max_length": 200,
+          "null": false,
+          "blank": false,
+          "default": "",
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 332,
+          "unique": false,
+          "primary_key": false
+        },
+        "site_description": {
+          "max_length": 1000,
+          "null": false,
+          "blank": false,
+          "default": "",
+          "field_type": "TextField",
+          "source": "blog/models.py",
+          "line": 338,
+          "unique": false,
+          "primary_key": false
+        },
+        "site_seo_description": {
+          "max_length": 1000,
+          "null": false,
+          "blank": false,
+          "default": "",
+          "field_type": "TextField",
+          "source": "blog/models.py",
+          "line": 344,
+          "unique": false,
+          "primary_key": false
+        },
+        "site_keywords": {
+          "max_length": 1000,
+          "null": false,
+          "blank": false,
+          "default": "",
+          "field_type": "TextField",
+          "source": "blog/models.py",
+          "line": 346,
+          "unique": false,
+          "primary_key": false
+        },
+        "article_sub_length": {
+          "default": 300,
+          "field_type": "IntegerField",
+          "source": "blog/models.py",
+          "line": 352,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "sidebar_article_count": {
+          "default": 10,
+          "field_type": "IntegerField",
+          "source": "blog/models.py",
+          "line": 353,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "sidebar_comment_count": {
+          "default": 5,
+          "field_type": "IntegerField",
+          "source": "blog/models.py",
+          "line": 354,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "article_comment_count": {
+          "default": 5,
+          "field_type": "IntegerField",
+          "source": "blog/models.py",
+          "line": 355,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "show_google_adsense": {
+          "default": false,
+          "field_type": "BooleanField",
+          "source": "blog/models.py",
+          "line": 356,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "google_adsense_codes": {
+          "max_length": 2000,
+          "null": true,
+          "blank": true,
+          "default": "",
+          "field_type": "TextField",
+          "source": "blog/models.py",
+          "line": 357,
+          "unique": false,
+          "primary_key": false
+        },
+        "open_site_comment": {
+          "default": true,
+          "field_type": "BooleanField",
+          "source": "blog/models.py",
+          "line": 359,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "color_scheme": {
+          "max_length": 20,
+          "choices": "COLOR_SCHEMES",
+          "default": "purple",
+          "help_text": "_('选择网站的主题配色方案')",
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 360,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "global_header": {
+          "null": true,
+          "blank": true,
+          "default": "",
+          "field_type": "TextField",
+          "source": "blog/models.py",
+          "line": 366,
+          "unique": false,
+          "primary_key": false
+        },
+        "global_footer": {
+          "null": true,
+          "blank": true,
+          "default": "",
+          "field_type": "TextField",
+          "source": "blog/models.py",
+          "line": 367,
+          "unique": false,
+          "primary_key": false
+        },
+        "beian_code": {
+          "max_length": 2000,
+          "null": true,
+          "blank": true,
+          "default": "",
+          "field_type": "CharField",
+          "source": "blog/models.py",
+          "line": 368,
+          "unique": false,
+          "primary_key": false
+        },
+        "analytics_code": {
+          "max_length": 1000,
+          "null": false,
+          "blank": false,
+          "default": "",
+          "field_type": "TextField",
+          "source": "blog/models.py",
+          "line": 374,
+          "unique": false,
+          "primary_key": false
+        },
+        "show_gongan_code": {
+          "default": false,
+          "null": false,
+          "field_type": "BooleanField",
+          "source": "blog/models.py",
+          "line": 380,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "gongan_beiancode": {
+          "max_length": 2000,
+          "null": true,
+          "blank": true,
+          "default": "",
+          "field_type": "TextField",
+          "source": "blog/models.py",
+          "line": 382,
+          "unique": false,
+          "primary_key": false
+        },
+        "comment_need_review": {
+          "default": false,
+          "null": false,
+          "field_type": "BooleanField",
+          "source": "blog/models.py",
+          "line": 388,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "table": "blog_blogsettings",
+      "migration_fields": {
+        "id": {
+          "auto_created": true,
+          "primary_key": true,
+          "serialize": false,
+          "verbose_name": "ID",
+          "field_type": "BigAutoField",
+          "source": "blog/migrations/0001_initial.py",
+          "line": 22,
+          "null": false,
+          "blank": false,
+          "unique": false
+        },
+        "site_description": {
+          "default": "",
+          "max_length": 1000,
+          "verbose_name": "site description",
+          "field_type": "TextField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 208,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "site_seo_description": {
+          "default": "",
+          "max_length": 1000,
+          "verbose_name": "site seo description",
+          "field_type": "TextField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 223,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "site_keywords": {
+          "default": "",
+          "max_length": 1000,
+          "verbose_name": "site keywords",
+          "field_type": "TextField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 213,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "article_sub_length": {
+          "default": 300,
+          "verbose_name": "article sub length",
+          "field_type": "IntegerField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 178,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "sidebar_article_count": {
+          "default": 10,
+          "verbose_name": "sidebar article count",
+          "field_type": "IntegerField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 198,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "sidebar_comment_count": {
+          "default": 5,
+          "verbose_name": "sidebar comment count",
+          "field_type": "IntegerField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 203,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "article_comment_count": {
+          "default": 5,
+          "verbose_name": "article comment count",
+          "field_type": "IntegerField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 173,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "show_google_adsense": {
+          "default": false,
+          "verbose_name": "show adsense",
+          "field_type": "BooleanField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 193,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "google_adsense_codes": {
+          "blank": true,
+          "default": "",
+          "max_length": 2000,
+          "null": true,
+          "verbose_name": "adsense code",
+          "field_type": "TextField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 183,
+          "unique": false,
+          "primary_key": false
+        },
+        "open_site_comment": {
+          "default": true,
+          "verbose_name": "open site comment",
+          "field_type": "BooleanField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 188,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "show_gongan_code": {
+          "default": false,
+          "verbose_name": "是否显示公安备案号",
+          "field_type": "BooleanField",
+          "source": "blog/migrations/0001_initial.py",
+          "line": 36,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "gongan_beiancode": {
+          "blank": true,
+          "default": "",
+          "max_length": 2000,
+          "null": true,
+          "verbose_name": "公安备案号",
+          "field_type": "TextField",
+          "source": "blog/migrations/0001_initial.py",
+          "line": 37,
+          "unique": false,
+          "primary_key": false
+        },
+        "global_footer": {
+          "blank": true,
+          "default": "",
+          "null": true,
+          "verbose_name": "公共尾部",
+          "field_type": "TextField",
+          "source": "blog/migrations/0002_blogsettings_global_footer_and_more.py",
+          "line": 16,
+          "unique": false,
+          "primary_key": false
+        },
+        "global_header": {
+          "blank": true,
+          "default": "",
+          "null": true,
+          "verbose_name": "公共头部",
+          "field_type": "TextField",
+          "source": "blog/migrations/0002_blogsettings_global_footer_and_more.py",
+          "line": 21,
+          "unique": false,
+          "primary_key": false
+        },
+        "comment_need_review": {
+          "default": false,
+          "verbose_name": "评论是否需要审核",
+          "field_type": "BooleanField",
+          "source": "blog/migrations/0003_blogsettings_comment_need_review.py",
+          "line": 15,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "analytics_code": {
+          "default": "",
+          "max_length": 1000,
+          "verbose_name": "网站统计代码",
+          "field_type": "TextField",
+          "source": "blog/migrations/0001_initial.py",
+          "line": 35,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "beian_code": {
+          "blank": true,
+          "default": "",
+          "max_length": 2000,
+          "null": true,
+          "verbose_name": "备案号",
+          "field_type": "CharField",
+          "source": "blog/migrations/0001_initial.py",
+          "line": 34,
+          "unique": false,
+          "primary_key": false
+        },
+        "site_name": {
+          "default": "",
+          "max_length": 200,
+          "verbose_name": "site name",
+          "field_type": "CharField",
+          "source": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+          "line": 218,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "color_scheme": {
+          "choices": [
+            [
+              "purple",
+              "紫色主题 - Purple Dream"
+            ],
+            [
+              "blue",
+              "蓝色主题 - Ocean Blue"
+            ],
+            [
+              "green",
+              "绿色主题 - Forest Green"
+            ],
+            [
+              "orange",
+              "橙色主题 - Sunset Orange"
+            ],
+            [
+              "pink",
+              "粉色主题 - Cherry Blossom"
+            ],
+            [
+              "red",
+              "红色主题 - Ruby Red"
+            ],
+            [
+              "indigo",
+              "靛蓝主题 - Midnight Indigo"
+            ],
+            [
+              "teal",
+              "青色主题 - Teal Wave"
+            ]
+          ],
+          "default": "purple",
+          "help_text": "选择网站的主题配色方案",
+          "max_length": 20,
+          "verbose_name": "配色方案",
+          "field_type": "CharField",
+          "source": "blog/migrations/0008_blogsettings_color_scheme.py",
+          "line": 16,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "migration_options": {
+        "verbose_name": "Website configuration",
+        "verbose_name_plural": "Website configuration"
+      },
+      "migration_indexes": []
+    },
+    "Comment": {
+      "name": "Comment",
+      "app": "comments",
+      "bases": [
+        "models.Model"
+      ],
+      "source": "comments/models.py",
+      "line": 11,
+      "declared_fields": {
+        "body": {
+          "max_length": 300,
+          "field_type": "TextField",
+          "source": "comments/models.py",
+          "line": 12,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "comments/models.py",
+          "line": 13,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "comments/models.py",
+          "line": 14,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "author": {
+          "verbose_name": "_('author')",
+          "on_delete": "models.CASCADE",
+          "field_type": "ForeignKey",
+          "source": "comments/models.py",
+          "line": 15,
+          "to": "settings.AUTH_USER_MODEL",
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "article": {
+          "verbose_name": "_('article')",
+          "on_delete": "models.CASCADE",
+          "field_type": "ForeignKey",
+          "source": "comments/models.py",
+          "line": 19,
+          "to": "Article",
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "parent_comment": {
+          "verbose_name": "_('parent comment')",
+          "blank": true,
+          "null": true,
+          "on_delete": "models.CASCADE",
+          "field_type": "ForeignKey",
+          "source": "comments/models.py",
+          "line": 23,
+          "to": "self",
+          "unique": false,
+          "primary_key": false
+        },
+        "is_enable": {
+          "default": false,
+          "blank": false,
+          "null": false,
+          "field_type": "BooleanField",
+          "source": "comments/models.py",
+          "line": 29,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "meta": {
+        "ordering": [
+          "-id"
+        ],
+        "verbose_name": "_('comment')",
+        "verbose_name_plural": "verbose_name",
+        "get_latest_by": "id",
+        "indexes": [
+          "models.Index(fields=['article', 'parent_comment', 'is_enable'], name='idx_art_parent_enable')",
+          "models.Index(fields=['is_enable', '-id'], name='idx_enable_id')"
+        ]
+      },
+      "fields": {
+        "id": {
+          "field_type": "BigAutoField",
+          "primary_key": true,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "source": "djangoblog/settings.py",
+          "line": 448
+        },
+        "body": {
+          "max_length": 300,
+          "field_type": "TextField",
+          "source": "comments/models.py",
+          "line": 12,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "comments/models.py",
+          "line": 13,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "comments/models.py",
+          "line": 14,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "author": {
+          "verbose_name": "_('author')",
+          "on_delete": "models.CASCADE",
+          "field_type": "ForeignKey",
+          "source": "comments/models.py",
+          "line": 15,
+          "to": "settings.AUTH_USER_MODEL",
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "article": {
+          "verbose_name": "_('article')",
+          "on_delete": "models.CASCADE",
+          "field_type": "ForeignKey",
+          "source": "comments/models.py",
+          "line": 19,
+          "to": "Article",
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "parent_comment": {
+          "verbose_name": "_('parent comment')",
+          "blank": true,
+          "null": true,
+          "on_delete": "models.CASCADE",
+          "field_type": "ForeignKey",
+          "source": "comments/models.py",
+          "line": 23,
+          "to": "self",
+          "unique": false,
+          "primary_key": false
+        },
+        "is_enable": {
+          "default": false,
+          "blank": false,
+          "null": false,
+          "field_type": "BooleanField",
+          "source": "comments/models.py",
+          "line": 29,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "table": "comments_comment",
+      "migration_fields": {
+        "id": {
+          "auto_created": true,
+          "primary_key": true,
+          "serialize": false,
+          "verbose_name": "ID",
+          "field_type": "BigAutoField",
+          "source": "comments/migrations/0001_initial.py",
+          "line": 22,
+          "null": false,
+          "blank": false,
+          "unique": false
+        },
+        "body": {
+          "max_length": 300,
+          "verbose_name": "正文",
+          "field_type": "TextField",
+          "source": "comments/migrations/0001_initial.py",
+          "line": 23,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "is_enable": {
+          "default": false,
+          "verbose_name": "enable",
+          "field_type": "BooleanField",
+          "source": "comments/migrations/0003_alter_comment_options_remove_comment_created_time_and_more.py",
+          "line": 53,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "article": {
+          "on_delete": "django.db.models.deletion.CASCADE",
+          "to": "blog.article",
+          "verbose_name": "article",
+          "field_type": "ForeignKey",
+          "source": "comments/migrations/0003_alter_comment_options_remove_comment_created_time_and_more.py",
+          "line": 43,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "author": {
+          "on_delete": "django.db.models.deletion.CASCADE",
+          "to": "settings.AUTH_USER_MODEL",
+          "verbose_name": "author",
+          "field_type": "ForeignKey",
+          "source": "comments/migrations/0003_alter_comment_options_remove_comment_created_time_and_more.py",
+          "line": 48,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "parent_comment": {
+          "blank": true,
+          "null": true,
+          "on_delete": "django.db.models.deletion.CASCADE",
+          "to": "comments.comment",
+          "verbose_name": "parent comment",
+          "field_type": "ForeignKey",
+          "source": "comments/migrations/0003_alter_comment_options_remove_comment_created_time_and_more.py",
+          "line": 58,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "default": "django.utils.timezone.now",
+          "verbose_name": "creation time",
+          "field_type": "DateTimeField",
+          "source": "comments/migrations/0003_alter_comment_options_remove_comment_created_time_and_more.py",
+          "line": 33,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "default": "django.utils.timezone.now",
+          "verbose_name": "last modify time",
+          "field_type": "DateTimeField",
+          "source": "comments/migrations/0003_alter_comment_options_remove_comment_created_time_and_more.py",
+          "line": 38,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "migration_options": {
+        "verbose_name": "comment",
+        "verbose_name_plural": "comment",
+        "ordering": [
+          "-id"
+        ],
+        "get_latest_by": "id"
+      },
+      "migration_indexes": [
+        {
+          "fields": [
+            "article",
+            "parent_comment",
+            "is_enable"
+          ],
+          "name": "idx_art_parent_enable"
+        },
+        {
+          "fields": [
+            "is_enable",
+            "-id"
+          ],
+          "name": "idx_enable_id"
+        }
+      ]
+    },
+    "CommentReaction": {
+      "name": "CommentReaction",
+      "app": "comments",
+      "bases": [
+        "models.Model"
+      ],
+      "source": "comments/models.py",
+      "line": 94,
+      "declared_fields": {
+        "comment": {
+          "verbose_name": "_('comment')",
+          "on_delete": "models.CASCADE",
+          "related_name": "reactions",
+          "field_type": "ForeignKey",
+          "source": "comments/models.py",
+          "line": 109,
+          "to": "Comment",
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "user": {
+          "verbose_name": "_('user')",
+          "on_delete": "models.CASCADE",
+          "field_type": "ForeignKey",
+          "source": "comments/models.py",
+          "line": 115,
+          "to": "settings.AUTH_USER_MODEL",
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "reaction_type": {
+          "max_length": 10,
+          "choices": "REACTION_CHOICES",
+          "field_type": "CharField",
+          "source": "comments/models.py",
+          "line": 120,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "created_at": {
+          "auto_now_add": true,
+          "field_type": "DateTimeField",
+          "source": "comments/models.py",
+          "line": 125,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "meta": {
+        "verbose_name": "_('comment reaction')",
+        "verbose_name_plural": "_('comment reactions')",
+        "unique_together": [
+          "comment",
+          "user",
+          "reaction_type"
+        ],
+        "indexes": [
+          "models.Index(fields=['comment', 'reaction_type'], name='idx_comment_reaction')"
+        ]
+      },
+      "fields": {
+        "id": {
+          "field_type": "BigAutoField",
+          "primary_key": true,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "source": "djangoblog/settings.py",
+          "line": 448
+        },
+        "comment": {
+          "verbose_name": "_('comment')",
+          "on_delete": "models.CASCADE",
+          "related_name": "reactions",
+          "field_type": "ForeignKey",
+          "source": "comments/models.py",
+          "line": 109,
+          "to": "Comment",
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "user": {
+          "verbose_name": "_('user')",
+          "on_delete": "models.CASCADE",
+          "field_type": "ForeignKey",
+          "source": "comments/models.py",
+          "line": 115,
+          "to": "settings.AUTH_USER_MODEL",
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "reaction_type": {
+          "max_length": 10,
+          "choices": "REACTION_CHOICES",
+          "field_type": "CharField",
+          "source": "comments/models.py",
+          "line": 120,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "created_at": {
+          "auto_now_add": true,
+          "field_type": "DateTimeField",
+          "source": "comments/models.py",
+          "line": 125,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "table": "comments_commentreaction",
+      "migration_fields": {
+        "id": {
+          "auto_created": true,
+          "primary_key": true,
+          "serialize": false,
+          "verbose_name": "ID",
+          "field_type": "BigAutoField",
+          "source": "comments/migrations/0005_commentreaction.py",
+          "line": 19,
+          "null": false,
+          "blank": false,
+          "unique": false
+        },
+        "reaction_type": {
+          "choices": [
+            [
+              "👍",
+              "thumbs_up"
+            ],
+            [
+              "👎",
+              "thumbs_down"
+            ],
+            [
+              "❤️",
+              "heart"
+            ],
+            [
+              "😄",
+              "laugh"
+            ],
+            [
+              "🎉",
+              "hooray"
+            ],
+            [
+              "😕",
+              "confused"
+            ],
+            [
+              "🚀",
+              "rocket"
+            ],
+            [
+              "👀",
+              "eyes"
+            ]
+          ],
+          "max_length": 10,
+          "verbose_name": "reaction type",
+          "field_type": "CharField",
+          "source": "comments/migrations/0005_commentreaction.py",
+          "line": 20,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "created_at": {
+          "auto_now_add": true,
+          "verbose_name": "created at",
+          "field_type": "DateTimeField",
+          "source": "comments/migrations/0005_commentreaction.py",
+          "line": 21,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "comment": {
+          "on_delete": "django.db.models.deletion.CASCADE",
+          "related_name": "reactions",
+          "to": "comments.comment",
+          "verbose_name": "comment",
+          "field_type": "ForeignKey",
+          "source": "comments/migrations/0005_commentreaction.py",
+          "line": 22,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "user": {
+          "on_delete": "django.db.models.deletion.CASCADE",
+          "to": "settings.AUTH_USER_MODEL",
+          "verbose_name": "user",
+          "field_type": "ForeignKey",
+          "source": "comments/migrations/0005_commentreaction.py",
+          "line": 23,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "migration_options": {
+        "verbose_name": "comment reaction",
+        "verbose_name_plural": "comment reactions",
+        "indexes": [
+          "models.Index(fields=['comment', 'reaction_type'], name='idx_comment_reaction')"
+        ],
+        "unique_together": [
+          [
+            "comment",
+            "user",
+            "reaction_type"
+          ]
+        ]
+      },
+      "migration_indexes": []
+    },
+    "OAuthUser": {
+      "name": "OAuthUser",
+      "app": "oauth",
+      "bases": [
+        "models.Model"
+      ],
+      "source": "oauth/models.py",
+      "line": 9,
+      "declared_fields": {
+        "author": {
+          "verbose_name": "_('author')",
+          "blank": true,
+          "null": true,
+          "on_delete": "models.CASCADE",
+          "field_type": "ForeignKey",
+          "source": "oauth/models.py",
+          "line": 10,
+          "to": "settings.AUTH_USER_MODEL",
+          "unique": false,
+          "primary_key": false
+        },
+        "openid": {
+          "max_length": 50,
+          "field_type": "CharField",
+          "source": "oauth/models.py",
+          "line": 16,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "nickname": {
+          "max_length": 50,
+          "verbose_name": "_('nick name')",
+          "field_type": "CharField",
+          "source": "oauth/models.py",
+          "line": 17,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "token": {
+          "max_length": 150,
+          "null": true,
+          "blank": true,
+          "field_type": "CharField",
+          "source": "oauth/models.py",
+          "line": 18,
+          "unique": false,
+          "primary_key": false
+        },
+        "picture": {
+          "max_length": 350,
+          "blank": true,
+          "null": true,
+          "field_type": "CharField",
+          "source": "oauth/models.py",
+          "line": 19,
+          "unique": false,
+          "primary_key": false
+        },
+        "type": {
+          "blank": false,
+          "null": false,
+          "max_length": 50,
+          "field_type": "CharField",
+          "source": "oauth/models.py",
+          "line": 20,
+          "unique": false,
+          "primary_key": false
+        },
+        "email": {
+          "max_length": 50,
+          "null": true,
+          "blank": true,
+          "field_type": "CharField",
+          "source": "oauth/models.py",
+          "line": 21,
+          "unique": false,
+          "primary_key": false
+        },
+        "metadata": {
+          "null": true,
+          "blank": true,
+          "field_type": "TextField",
+          "source": "oauth/models.py",
+          "line": 22,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "oauth/models.py",
+          "line": 23,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "oauth/models.py",
+          "line": 24,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "meta": {
+        "verbose_name": "_('oauth user')",
+        "verbose_name_plural": "verbose_name",
+        "ordering": [
+          "-creation_time"
+        ]
+      },
+      "fields": {
+        "id": {
+          "field_type": "BigAutoField",
+          "primary_key": true,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "source": "djangoblog/settings.py",
+          "line": 448
+        },
+        "author": {
+          "verbose_name": "_('author')",
+          "blank": true,
+          "null": true,
+          "on_delete": "models.CASCADE",
+          "field_type": "ForeignKey",
+          "source": "oauth/models.py",
+          "line": 10,
+          "to": "settings.AUTH_USER_MODEL",
+          "unique": false,
+          "primary_key": false
+        },
+        "openid": {
+          "max_length": 50,
+          "field_type": "CharField",
+          "source": "oauth/models.py",
+          "line": 16,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "nickname": {
+          "max_length": 50,
+          "verbose_name": "_('nick name')",
+          "field_type": "CharField",
+          "source": "oauth/models.py",
+          "line": 17,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "token": {
+          "max_length": 150,
+          "null": true,
+          "blank": true,
+          "field_type": "CharField",
+          "source": "oauth/models.py",
+          "line": 18,
+          "unique": false,
+          "primary_key": false
+        },
+        "picture": {
+          "max_length": 350,
+          "blank": true,
+          "null": true,
+          "field_type": "CharField",
+          "source": "oauth/models.py",
+          "line": 19,
+          "unique": false,
+          "primary_key": false
+        },
+        "type": {
+          "blank": false,
+          "null": false,
+          "max_length": 50,
+          "field_type": "CharField",
+          "source": "oauth/models.py",
+          "line": 20,
+          "unique": false,
+          "primary_key": false
+        },
+        "email": {
+          "max_length": 50,
+          "null": true,
+          "blank": true,
+          "field_type": "CharField",
+          "source": "oauth/models.py",
+          "line": 21,
+          "unique": false,
+          "primary_key": false
+        },
+        "metadata": {
+          "null": true,
+          "blank": true,
+          "field_type": "TextField",
+          "source": "oauth/models.py",
+          "line": 22,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "oauth/models.py",
+          "line": 23,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "oauth/models.py",
+          "line": 24,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "table": "oauth_oauthuser",
+      "migration_fields": {
+        "id": {
+          "auto_created": true,
+          "primary_key": true,
+          "serialize": false,
+          "verbose_name": "ID",
+          "field_type": "BigAutoField",
+          "source": "oauth/migrations/0001_initial.py",
+          "line": 39,
+          "null": false,
+          "blank": false,
+          "unique": false
+        },
+        "openid": {
+          "max_length": 50,
+          "field_type": "CharField",
+          "source": "oauth/migrations/0001_initial.py",
+          "line": 40,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "nickname": {
+          "max_length": 50,
+          "verbose_name": "nick name",
+          "field_type": "CharField",
+          "source": "oauth/migrations/0003_alter_oauthuser_nickname.py",
+          "line": 16,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "token": {
+          "blank": true,
+          "max_length": 150,
+          "null": true,
+          "field_type": "CharField",
+          "source": "oauth/migrations/0001_initial.py",
+          "line": 42,
+          "unique": false,
+          "primary_key": false
+        },
+        "picture": {
+          "blank": true,
+          "max_length": 350,
+          "null": true,
+          "field_type": "CharField",
+          "source": "oauth/migrations/0001_initial.py",
+          "line": 43,
+          "unique": false,
+          "primary_key": false
+        },
+        "type": {
+          "max_length": 50,
+          "field_type": "CharField",
+          "source": "oauth/migrations/0001_initial.py",
+          "line": 44,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "email": {
+          "blank": true,
+          "max_length": 50,
+          "null": true,
+          "field_type": "CharField",
+          "source": "oauth/migrations/0001_initial.py",
+          "line": 45,
+          "unique": false,
+          "primary_key": false
+        },
+        "metadata": {
+          "blank": true,
+          "null": true,
+          "field_type": "TextField",
+          "source": "oauth/migrations/0001_initial.py",
+          "line": 46,
+          "unique": false,
+          "primary_key": false
+        },
+        "author": {
+          "blank": true,
+          "null": true,
+          "on_delete": "django.db.models.deletion.CASCADE",
+          "to": "settings.AUTH_USER_MODEL",
+          "verbose_name": "author",
+          "field_type": "ForeignKey",
+          "source": "oauth/migrations/0002_alter_oauthconfig_options_alter_oauthuser_options_and_more.py",
+          "line": 79,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "default": "django.utils.timezone.now",
+          "verbose_name": "creation time",
+          "field_type": "DateTimeField",
+          "source": "oauth/migrations/0002_alter_oauthconfig_options_alter_oauthuser_options_and_more.py",
+          "line": 54,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "default": "django.utils.timezone.now",
+          "verbose_name": "last modify time",
+          "field_type": "DateTimeField",
+          "source": "oauth/migrations/0002_alter_oauthconfig_options_alter_oauthuser_options_and_more.py",
+          "line": 59,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "migration_options": {
+        "verbose_name": "oauth user",
+        "verbose_name_plural": "oauth user",
+        "ordering": [
+          "-creation_time"
+        ]
+      },
+      "migration_indexes": []
+    },
+    "OAuthConfig": {
+      "name": "OAuthConfig",
+      "app": "oauth",
+      "bases": [
+        "models.Model"
+      ],
+      "source": "oauth/models.py",
+      "line": 35,
+      "declared_fields": {
+        "type": {
+          "max_length": 10,
+          "choices": "TYPE",
+          "default": "a",
+          "field_type": "CharField",
+          "source": "oauth/models.py",
+          "line": 43,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "appkey": {
+          "max_length": 200,
+          "verbose_name": "AppKey",
+          "field_type": "CharField",
+          "source": "oauth/models.py",
+          "line": 44,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "appsecret": {
+          "max_length": 200,
+          "verbose_name": "AppSecret",
+          "field_type": "CharField",
+          "source": "oauth/models.py",
+          "line": 45,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "callback_url": {
+          "max_length": 200,
+          "verbose_name": "_('callback url')",
+          "blank": false,
+          "default": "",
+          "field_type": "CharField",
+          "source": "oauth/models.py",
+          "line": 46,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "is_enable": {
+          "default": true,
+          "blank": false,
+          "null": false,
+          "field_type": "BooleanField",
+          "source": "oauth/models.py",
+          "line": 51,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "oauth/models.py",
+          "line": 53,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "oauth/models.py",
+          "line": 54,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "meta": {
+        "verbose_name": "oauth配置",
+        "verbose_name_plural": "verbose_name",
+        "ordering": [
+          "-creation_time"
+        ]
+      },
+      "fields": {
+        "id": {
+          "field_type": "BigAutoField",
+          "primary_key": true,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "source": "djangoblog/settings.py",
+          "line": 448
+        },
+        "type": {
+          "max_length": 10,
+          "choices": "TYPE",
+          "default": "a",
+          "field_type": "CharField",
+          "source": "oauth/models.py",
+          "line": 43,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "appkey": {
+          "max_length": 200,
+          "verbose_name": "AppKey",
+          "field_type": "CharField",
+          "source": "oauth/models.py",
+          "line": 44,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "appsecret": {
+          "max_length": 200,
+          "verbose_name": "AppSecret",
+          "field_type": "CharField",
+          "source": "oauth/models.py",
+          "line": 45,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "callback_url": {
+          "max_length": 200,
+          "verbose_name": "_('callback url')",
+          "blank": false,
+          "default": "",
+          "field_type": "CharField",
+          "source": "oauth/models.py",
+          "line": 46,
+          "null": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "is_enable": {
+          "default": true,
+          "blank": false,
+          "null": false,
+          "field_type": "BooleanField",
+          "source": "oauth/models.py",
+          "line": 51,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "oauth/models.py",
+          "line": 53,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "oauth/models.py",
+          "line": 54,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "table": "oauth_oauthconfig",
+      "migration_fields": {
+        "id": {
+          "auto_created": true,
+          "primary_key": true,
+          "serialize": false,
+          "verbose_name": "ID",
+          "field_type": "BigAutoField",
+          "source": "oauth/migrations/0001_initial.py",
+          "line": 21,
+          "null": false,
+          "blank": false,
+          "unique": false
+        },
+        "type": {
+          "choices": [
+            [
+              "weibo",
+              "weibo"
+            ],
+            [
+              "google",
+              "google"
+            ],
+            [
+              "github",
+              "GitHub"
+            ],
+            [
+              "facebook",
+              "FaceBook"
+            ],
+            [
+              "qq",
+              "QQ"
+            ]
+          ],
+          "default": "a",
+          "max_length": 10,
+          "verbose_name": "type",
+          "field_type": "CharField",
+          "source": "oauth/migrations/0002_alter_oauthconfig_options_alter_oauthuser_options_and_more.py",
+          "line": 74,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "appkey": {
+          "max_length": 200,
+          "verbose_name": "AppKey",
+          "field_type": "CharField",
+          "source": "oauth/migrations/0001_initial.py",
+          "line": 23,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "appsecret": {
+          "max_length": 200,
+          "verbose_name": "AppSecret",
+          "field_type": "CharField",
+          "source": "oauth/migrations/0001_initial.py",
+          "line": 24,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "callback_url": {
+          "default": "",
+          "max_length": 200,
+          "verbose_name": "callback url",
+          "field_type": "CharField",
+          "source": "oauth/migrations/0002_alter_oauthconfig_options_alter_oauthuser_options_and_more.py",
+          "line": 64,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "is_enable": {
+          "default": true,
+          "verbose_name": "is enable",
+          "field_type": "BooleanField",
+          "source": "oauth/migrations/0002_alter_oauthconfig_options_alter_oauthuser_options_and_more.py",
+          "line": 69,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "default": "django.utils.timezone.now",
+          "verbose_name": "creation time",
+          "field_type": "DateTimeField",
+          "source": "oauth/migrations/0002_alter_oauthconfig_options_alter_oauthuser_options_and_more.py",
+          "line": 44,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "default": "django.utils.timezone.now",
+          "verbose_name": "last modify time",
+          "field_type": "DateTimeField",
+          "source": "oauth/migrations/0002_alter_oauthconfig_options_alter_oauthuser_options_and_more.py",
+          "line": 49,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "migration_options": {
+        "verbose_name": "oauth配置",
+        "verbose_name_plural": "oauth配置",
+        "ordering": [
+          "-creation_time"
+        ]
+      },
+      "migration_indexes": []
+    },
+    "commands": {
+      "name": "commands",
+      "app": "servermanager",
+      "bases": [
+        "models.Model"
+      ],
+      "source": "servermanager/models.py",
+      "line": 5,
+      "declared_fields": {
+        "title": {
+          "max_length": 300,
+          "field_type": "CharField",
+          "source": "servermanager/models.py",
+          "line": 6,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "command": {
+          "max_length": 2000,
+          "field_type": "CharField",
+          "source": "servermanager/models.py",
+          "line": 7,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "describe": {
+          "max_length": 300,
+          "field_type": "CharField",
+          "source": "servermanager/models.py",
+          "line": 8,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "auto_now_add": true,
+          "field_type": "DateTimeField",
+          "source": "servermanager/models.py",
+          "line": 9,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "auto_now": true,
+          "field_type": "DateTimeField",
+          "source": "servermanager/models.py",
+          "line": 10,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "meta": {
+        "verbose_name": "命令",
+        "verbose_name_plural": "verbose_name"
+      },
+      "fields": {
+        "id": {
+          "field_type": "BigAutoField",
+          "primary_key": true,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "source": "djangoblog/settings.py",
+          "line": 448
+        },
+        "title": {
+          "max_length": 300,
+          "field_type": "CharField",
+          "source": "servermanager/models.py",
+          "line": 6,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "command": {
+          "max_length": 2000,
+          "field_type": "CharField",
+          "source": "servermanager/models.py",
+          "line": 7,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "describe": {
+          "max_length": 300,
+          "field_type": "CharField",
+          "source": "servermanager/models.py",
+          "line": 8,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "auto_now_add": true,
+          "field_type": "DateTimeField",
+          "source": "servermanager/models.py",
+          "line": 9,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "auto_now": true,
+          "field_type": "DateTimeField",
+          "source": "servermanager/models.py",
+          "line": 10,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "table": "servermanager_commands",
+      "migration_fields": {
+        "id": {
+          "auto_created": true,
+          "primary_key": true,
+          "serialize": false,
+          "verbose_name": "ID",
+          "field_type": "BigAutoField",
+          "source": "servermanager/migrations/0001_initial.py",
+          "line": 17,
+          "null": false,
+          "blank": false,
+          "unique": false
+        },
+        "title": {
+          "max_length": 300,
+          "verbose_name": "命令标题",
+          "field_type": "CharField",
+          "source": "servermanager/migrations/0001_initial.py",
+          "line": 18,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "command": {
+          "max_length": 2000,
+          "verbose_name": "命令",
+          "field_type": "CharField",
+          "source": "servermanager/migrations/0001_initial.py",
+          "line": 19,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "describe": {
+          "max_length": 300,
+          "verbose_name": "命令描述",
+          "field_type": "CharField",
+          "source": "servermanager/migrations/0001_initial.py",
+          "line": 20,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "auto_now_add": true,
+          "verbose_name": "创建时间",
+          "field_type": "DateTimeField",
+          "source": "servermanager/migrations/0001_initial.py",
+          "line": 21,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "auto_now": true,
+          "verbose_name": "修改时间",
+          "field_type": "DateTimeField",
+          "source": "servermanager/migrations/0001_initial.py",
+          "line": 22,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "migration_options": {
+        "verbose_name": "命令",
+        "verbose_name_plural": "命令"
+      },
+      "migration_indexes": []
+    },
+    "EmailSendLog": {
+      "name": "EmailSendLog",
+      "app": "servermanager",
+      "bases": [
+        "models.Model"
+      ],
+      "source": "servermanager/models.py",
+      "line": 20,
+      "declared_fields": {
+        "emailto": {
+          "max_length": 300,
+          "field_type": "CharField",
+          "source": "servermanager/models.py",
+          "line": 21,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "title": {
+          "max_length": 2000,
+          "field_type": "CharField",
+          "source": "servermanager/models.py",
+          "line": 22,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "content": {
+          "field_type": "TextField",
+          "source": "servermanager/models.py",
+          "line": 23,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "send_result": {
+          "default": false,
+          "field_type": "BooleanField",
+          "source": "servermanager/models.py",
+          "line": 24,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "auto_now_add": true,
+          "field_type": "DateTimeField",
+          "source": "servermanager/models.py",
+          "line": 25,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "meta": {
+        "verbose_name": "邮件发送log",
+        "verbose_name_plural": "verbose_name",
+        "ordering": [
+          "-creation_time"
+        ]
+      },
+      "fields": {
+        "id": {
+          "field_type": "BigAutoField",
+          "primary_key": true,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "source": "djangoblog/settings.py",
+          "line": 448
+        },
+        "emailto": {
+          "max_length": 300,
+          "field_type": "CharField",
+          "source": "servermanager/models.py",
+          "line": 21,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "title": {
+          "max_length": 2000,
+          "field_type": "CharField",
+          "source": "servermanager/models.py",
+          "line": 22,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "content": {
+          "field_type": "TextField",
+          "source": "servermanager/models.py",
+          "line": 23,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "send_result": {
+          "default": false,
+          "field_type": "BooleanField",
+          "source": "servermanager/models.py",
+          "line": 24,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "auto_now_add": true,
+          "field_type": "DateTimeField",
+          "source": "servermanager/models.py",
+          "line": 25,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "table": "servermanager_emailsendlog",
+      "migration_fields": {
+        "id": {
+          "auto_created": true,
+          "primary_key": true,
+          "serialize": false,
+          "verbose_name": "ID",
+          "field_type": "BigAutoField",
+          "source": "servermanager/migrations/0001_initial.py",
+          "line": 32,
+          "null": false,
+          "blank": false,
+          "unique": false
+        },
+        "emailto": {
+          "max_length": 300,
+          "verbose_name": "收件人",
+          "field_type": "CharField",
+          "source": "servermanager/migrations/0001_initial.py",
+          "line": 33,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "title": {
+          "max_length": 2000,
+          "verbose_name": "邮件标题",
+          "field_type": "CharField",
+          "source": "servermanager/migrations/0001_initial.py",
+          "line": 34,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "content": {
+          "verbose_name": "邮件内容",
+          "field_type": "TextField",
+          "source": "servermanager/migrations/0001_initial.py",
+          "line": 35,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "send_result": {
+          "default": false,
+          "verbose_name": "结果",
+          "field_type": "BooleanField",
+          "source": "servermanager/migrations/0001_initial.py",
+          "line": 36,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "creation_time": {
+          "auto_now_add": true,
+          "verbose_name": "创建时间",
+          "field_type": "DateTimeField",
+          "source": "servermanager/migrations/0001_initial.py",
+          "line": 37,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "migration_options": {
+        "verbose_name": "邮件发送log",
+        "verbose_name_plural": "邮件发送log",
+        "ordering": [
+          "-creation_time"
+        ]
+      },
+      "migration_indexes": []
+    }
+  },
+  "abstract_models": {
+    "BaseModel": {
+      "name": "BaseModel",
+      "app": "blog",
+      "bases": [
+        "models.Model"
+      ],
+      "source": "blog/models.py",
+      "line": 29,
+      "declared_fields": {
+        "id": {
+          "primary_key": true,
+          "field_type": "AutoField",
+          "source": "blog/models.py",
+          "line": 30,
+          "null": false,
+          "blank": false,
+          "unique": false
+        },
+        "creation_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "blog/models.py",
+          "line": 31,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        },
+        "last_modify_time": {
+          "default": "now",
+          "field_type": "DateTimeField",
+          "source": "blog/models.py",
+          "line": 32,
+          "null": false,
+          "blank": false,
+          "unique": false,
+          "primary_key": false
+        }
+      },
+      "meta": {
+        "abstract": true
+      }
+    }
+  },
+  "relationships": [
+    {
+      "model": "Article",
+      "field": "author",
+      "target": "accounts.bloguser",
+      "kind": "ForeignKey",
+      "null": false,
+      "on_delete": "CASCADE",
+      "source": "blog/models.py",
+      "line": 92
+    },
+    {
+      "model": "Article",
+      "field": "category",
+      "target": "blog.category",
+      "kind": "ForeignKey",
+      "null": false,
+      "on_delete": "CASCADE",
+      "source": "blog/models.py",
+      "line": 101
+    },
+    {
+      "model": "Article",
+      "field": "tags",
+      "target": "blog.tag",
+      "kind": "ManyToManyField",
+      "null": false,
+      "on_delete": "",
+      "source": "blog/models.py",
+      "line": 107
+    },
+    {
+      "model": "Category",
+      "field": "parent_category",
+      "target": "blog.category",
+      "kind": "ForeignKey",
+      "null": true,
+      "on_delete": "CASCADE",
+      "source": "blog/models.py",
+      "line": 194
+    },
+    {
+      "model": "Comment",
+      "field": "author",
+      "target": "accounts.bloguser",
+      "kind": "ForeignKey",
+      "null": false,
+      "on_delete": "CASCADE",
+      "source": "comments/models.py",
+      "line": 15
+    },
+    {
+      "model": "Comment",
+      "field": "article",
+      "target": "blog.article",
+      "kind": "ForeignKey",
+      "null": false,
+      "on_delete": "CASCADE",
+      "source": "comments/models.py",
+      "line": 19
+    },
+    {
+      "model": "Comment",
+      "field": "parent_comment",
+      "target": "comments.comment",
+      "kind": "ForeignKey",
+      "null": true,
+      "on_delete": "CASCADE",
+      "source": "comments/models.py",
+      "line": 23
+    },
+    {
+      "model": "CommentReaction",
+      "field": "comment",
+      "target": "comments.comment",
+      "kind": "ForeignKey",
+      "null": false,
+      "on_delete": "CASCADE",
+      "source": "comments/models.py",
+      "line": 109
+    },
+    {
+      "model": "CommentReaction",
+      "field": "user",
+      "target": "accounts.bloguser",
+      "kind": "ForeignKey",
+      "null": false,
+      "on_delete": "CASCADE",
+      "source": "comments/models.py",
+      "line": 115
+    },
+    {
+      "model": "OAuthUser",
+      "field": "author",
+      "target": "accounts.bloguser",
+      "kind": "ForeignKey",
+      "null": true,
+      "on_delete": "CASCADE",
+      "source": "oauth/models.py",
+      "line": 10
+    }
+  ],
+  "migration_files": [
+    "accounts/migrations/0001_initial.py",
+    "accounts/migrations/0002_alter_bloguser_options_remove_bloguser_created_time_and_more.py",
+    "blog/migrations/0001_initial.py",
+    "blog/migrations/0002_blogsettings_global_footer_and_more.py",
+    "blog/migrations/0003_blogsettings_comment_need_review.py",
+    "blog/migrations/0004_rename_analyticscode_blogsettings_analytics_code_and_more.py",
+    "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+    "blog/migrations/0006_alter_blogsettings_options.py",
+    "blog/migrations/0007_article_idx_type_status_pub_article_idx_status_views_and_more.py",
+    "blog/migrations/0008_blogsettings_color_scheme.py",
+    "comments/migrations/0001_initial.py",
+    "comments/migrations/0002_alter_comment_is_enable.py",
+    "comments/migrations/0003_alter_comment_options_remove_comment_created_time_and_more.py",
+    "comments/migrations/0004_comment_idx_art_parent_enable_comment_idx_enable_id.py",
+    "comments/migrations/0005_commentreaction.py",
+    "oauth/migrations/0001_initial.py",
+    "oauth/migrations/0002_alter_oauthconfig_options_alter_oauthuser_options_and_more.py",
+    "oauth/migrations/0003_alter_oauthuser_nickname.py",
+    "servermanager/migrations/0001_initial.py",
+    "servermanager/migrations/0002_alter_emailsendlog_options_and_more.py"
+  ],
+  "migration_operations": {
+    "CreateModel": 13,
+    "AlterModelOptions": 11,
+    "RemoveField": 16,
+    "AddField": 20,
+    "AlterField": 51,
+    "RenameField": 6,
+    "AddIndex": 6
+  },
+  "source_manifest": [
+    {
+      "path": "accounts/models.py",
+      "sha256": "d5927c889fc89ca6308066b893f374cd43c0e311c7bc24551e9f42a9ae930ab0",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/accounts/models.py"
+    },
+    {
+      "path": "blog/models.py",
+      "sha256": "818479e03bcf03243795c73fae098e6962aec5c17967c63c9aad09d1b1927986",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/blog/models.py"
+    },
+    {
+      "path": "comments/models.py",
+      "sha256": "6bf088fdae4adbadc5a639140a9065ffada34fec89a804aafc31e013ac38e482",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/comments/models.py"
+    },
+    {
+      "path": "oauth/models.py",
+      "sha256": "effcc8faa0a1796d726bbc0e97feac0a837a159493bfac3d7585fec8ed978d6e",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/oauth/models.py"
+    },
+    {
+      "path": "servermanager/models.py",
+      "sha256": "f31d34086647cbaa4c2619408c117ea527330a98f7bc99bfbe50812a8f1dee09",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/servermanager/models.py"
+    },
+    {
+      "path": "accounts/migrations/0001_initial.py",
+      "sha256": "19ece43eb54e6c13671501f194de0e410c90fb57ae8e57410aaeb2b9a3bc94bb",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/accounts/migrations/0001_initial.py"
+    },
+    {
+      "path": "accounts/migrations/0002_alter_bloguser_options_remove_bloguser_created_time_and_more.py",
+      "sha256": "bf232fc3a2d5a3e344f7a6ac18c030815021275670c18ef564658355ea110880",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/accounts/migrations/0002_alter_bloguser_options_remove_bloguser_created_time_and_more.py"
+    },
+    {
+      "path": "blog/migrations/0001_initial.py",
+      "sha256": "831b689cf019c1d409108e06c5a858979577d646fea691a7cf355538d0cfce9f",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/blog/migrations/0001_initial.py"
+    },
+    {
+      "path": "blog/migrations/0002_blogsettings_global_footer_and_more.py",
+      "sha256": "17c5b420197d079b03edb0aa44476aadb3aca35e8f7a0ffb0300e57f3b849ee9",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/blog/migrations/0002_blogsettings_global_footer_and_more.py"
+    },
+    {
+      "path": "blog/migrations/0003_blogsettings_comment_need_review.py",
+      "sha256": "e09f325233c3fab24ff965b126c74bcec801d6aad2ba43b5d710aadf8f7b2bad",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/blog/migrations/0003_blogsettings_comment_need_review.py"
+    },
+    {
+      "path": "blog/migrations/0004_rename_analyticscode_blogsettings_analytics_code_and_more.py",
+      "sha256": "5c885a78f3fa8e00c5a86094490c2364c65eccc90ab0a3c6ced97a336ac2edd6",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/blog/migrations/0004_rename_analyticscode_blogsettings_analytics_code_and_more.py"
+    },
+    {
+      "path": "blog/migrations/0005_alter_article_options_alter_category_options_and_more.py",
+      "sha256": "2a6d0870c6c1c38fb9627e062bac311989d6558531428bc0eda12a8e2fa15f28",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/blog/migrations/0005_alter_article_options_alter_category_options_and_more.py"
+    },
+    {
+      "path": "blog/migrations/0006_alter_blogsettings_options.py",
+      "sha256": "495e93ba5663d627666d7740babf090182539695744e56eb54a32c5adcfb4b9f",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/blog/migrations/0006_alter_blogsettings_options.py"
+    },
+    {
+      "path": "blog/migrations/0007_article_idx_type_status_pub_article_idx_status_views_and_more.py",
+      "sha256": "1565d8784592c9e0b7b6eb9f80bbdb2aad0753b67d2bdd356f7ad483182d9cb0",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/blog/migrations/0007_article_idx_type_status_pub_article_idx_status_views_and_more.py"
+    },
+    {
+      "path": "blog/migrations/0008_blogsettings_color_scheme.py",
+      "sha256": "81cc1f4f173035cc702d1079dfc22940061f4d909da6d0e9aab7b8a3bab6b2d2",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/blog/migrations/0008_blogsettings_color_scheme.py"
+    },
+    {
+      "path": "comments/migrations/0001_initial.py",
+      "sha256": "083cd542024b29875f9c3afa0cd0aaff5a6aeb54194ddc52b567649f639fd631",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/comments/migrations/0001_initial.py"
+    },
+    {
+      "path": "comments/migrations/0002_alter_comment_is_enable.py",
+      "sha256": "af2ed288cd3b66d2e52302dcb40407d768c614e6d8f864f241a9b24cc7c029c3",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/comments/migrations/0002_alter_comment_is_enable.py"
+    },
+    {
+      "path": "comments/migrations/0003_alter_comment_options_remove_comment_created_time_and_more.py",
+      "sha256": "ac968dc04f02bd3512634e6343c21add9287252a8a912038134c3202953f8b21",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/comments/migrations/0003_alter_comment_options_remove_comment_created_time_and_more.py"
+    },
+    {
+      "path": "comments/migrations/0004_comment_idx_art_parent_enable_comment_idx_enable_id.py",
+      "sha256": "f5267ad275c32e7aec37264ce4aaf90ebb439cf3419236332c679bf73398830b",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/comments/migrations/0004_comment_idx_art_parent_enable_comment_idx_enable_id.py"
+    },
+    {
+      "path": "comments/migrations/0005_commentreaction.py",
+      "sha256": "59af03bbfc965ba616142fb6446e39e6085263522fa4e030e49d944706e22295",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/comments/migrations/0005_commentreaction.py"
+    },
+    {
+      "path": "oauth/migrations/0001_initial.py",
+      "sha256": "a1f11bd0ef0d68456435e5cdc86489dd116e493962b2a225b0802ee9d5af07af",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/oauth/migrations/0001_initial.py"
+    },
+    {
+      "path": "oauth/migrations/0002_alter_oauthconfig_options_alter_oauthuser_options_and_more.py",
+      "sha256": "fd20a95a6951b1a97f02b13f32a6329cc62ac664e7cbc9af83cfe1b636d009af",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/oauth/migrations/0002_alter_oauthconfig_options_alter_oauthuser_options_and_more.py"
+    },
+    {
+      "path": "oauth/migrations/0003_alter_oauthuser_nickname.py",
+      "sha256": "2d7d8c9f0afda39d42cdffc9de7d1a4018c3ce8bd06355157d1917a57b8d7558",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/oauth/migrations/0003_alter_oauthuser_nickname.py"
+    },
+    {
+      "path": "servermanager/migrations/0001_initial.py",
+      "sha256": "4d4d3a72209ca3fb33525d9446b9d2a7194b80683a5e74ea6a0b655d4dbea6b9",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/servermanager/migrations/0001_initial.py"
+    },
+    {
+      "path": "servermanager/migrations/0002_alter_emailsendlog_options_and_more.py",
+      "sha256": "4da75f0b8fd56fe15460740302562850adb5441d2eafc7db47b9d79f00741b5c",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/servermanager/migrations/0002_alter_emailsendlog_options_and_more.py"
+    },
+    {
+      "path": "djangoblog/settings.py",
+      "sha256": "a71093e9eaa458864d59f728ef3223791cd04c6306267491752750c2f86ee383",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/djangoblog/settings.py"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "d1df543c521ed8d0b86f5089164aae68793282ecd37081d831b3cda0539f9f2d",
+      "url": "https://github.com/liangliangyy/DjangoBlog/blob/0b253735ff1a86f3940e55286052e31d35d7d680/requirements.txt"
+    }
+  ],
+  "source_migration_differences": []
+}
