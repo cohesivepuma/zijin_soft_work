@@ -1,6 +1,10 @@
-# 任务②：DjangoBlog 界面、路由与页面跳转
+# 第 4 周《界面设计说明书》
+
+DjangoBlog · 任务②：界面截图、路由映射与页面跳转
 
 负责人：田瑞淼（2315302527，计科五班）。对应 [Issue #7](https://github.com/cohesivepuma/zijin_soft_work/issues/7)。
+
+> 文档整理日期：2026-11-16；截图及运行验证日期：2026-09-28。本文复用既有实测证据，本次只进行资料、源码映射、链接及记录一致性核对，未重新运行应用，也未重新截取页面。第 4 周为课程交付阶段名称，不代表本次编辑日期。
 
 本次实际启动 Django 服务，使用浏览器访问 **11 个代表性页面**，保存 **12 张页面截图**（含移动端菜单），完成 **18 条点击或搜索表单跳转检查**。页面均返回 HTTP 200；浏览器采集到的本地 CSS/JS 等资源无失败响应，未捕获 JavaScript 异常；另行检查发现站点图标 `/favicon.ico` 返回 404。每个结论的原始记录见 [路由及渲染证据](route-evidence.json) 和 [浏览器证据](browser-evidence.json)。
 
@@ -19,28 +23,38 @@
 | 本地服务 | `http://127.0.0.1:8765`，仅监听回环地址 |
 | 截图视口 | 桌面 1440 × 960，移动端 390 × 844；PNG 为整页截图 |
 
-任务①尚未合入 `develop`，因此这里只读取该固定提交的导入命令到仓库外运行，**没有把他人的代码或提交合入本任务分支**。导入命令的 SHA-256、数据来源及数量写入路由证据。仅额外设置站点显示名和不可登录的本地测试作者 `page_audit`，未新增文章或修改六篇文章正文。
+原实测时任务①尚未合入 `develop`，因此这里只读取该固定提交的导入命令到仓库外运行，**没有把他人的代码或提交合入本任务分支**。导入命令的 SHA-256、数据来源及数量写入路由证据。仅额外设置站点显示名和不可登录的本地测试作者 `page_audit`，未新增文章或修改六篇文章正文。
 
 运行原有路由、视图、模板和前端构建，未修改 `src/`。验证配置独立放在 [page_audit_settings.py](../tools/page_audit_settings.py)：以 SQLite 避免访问已有 MySQL 数据；启用上游已有 `TESTING` 分支，防止保存演示数据时向搜索引擎发送通知；邮件保存在内存中。本次是页面与跳转验证，不代表 MySQL、邮件、OAuth 或生产部署已验证。
 
-## 2. URL → 视图 → 模板清单
+## 2. 界面目标、页面用途与实现映射
+
+### 2.1 使用对象与界面组织
+
+本说明书面向课程评审、团队开发者和任务④文档编写者。界面的主要使用对象是匿名读者：通过首页、分类、标签、归档或关键词找到文章，阅读正文，再返回列表继续浏览。账号相关页面提供后续登录和注册的入口，本次没有验证身份认证是否成功。
+
+内容页采用共享的顶部站点标志、分类导航、搜索框、正文区域、桌面侧栏和页脚。文章列表以标题、摘要、分类和标签组织信息，详情页以标题与正文为核心；账号页使用独立居中的表单布局。移动端用可展开菜单承载导航。这里描述的是原项目实际呈现，不宣称重新设计或开发了这些页面。
+
+输入与反馈：搜索框通过 GET 参数 `q` 提交关键词；分类和标签通过链接中的 slug 确定筛选条件；标题链接进入文章详情；站点标志返回首页。友情链接为空时展示实际的 0 条结果。表单字段、校验文案和账号流程只按截图及源码说明，不把页面打开成功等同于业务流程成功。
+
+### 2.2 页面与截图索引
 
 以下路径是本次数据集的真实访问路径。模板名称相对 `src/DjangoBlog/templates/`；动态 URL 应使用模型的 `get_absolute_url()` 获取，不要在业务代码中硬编码示例 ID。
 
-| 页面与截图 | 实测 URL | 视图 | 实际渲染的主模板 |
-| --- | --- | --- | --- |
-| [首页](screenshots/home.png) | `/` | `blog.views.IndexView` | `blog/article_index.html` |
-| [分类](screenshots/category.png) | `/category/xu-qiu-yu-she-ji.html` | `blog.views.CategoryDetailView` | `blog/article_index.html` |
-| [标签](screenshots/tag.png) | `/tag/yong-hu-gu-shi.html` | `blog.views.TagDetailView` | `blog/article_index.html` |
-| [详情](screenshots/article.png) | `/article/2026/9/28/1.html` | `blog.views.ArticleDetailView` | `blog/article_detail.html` |
-| [作者](screenshots/author.png) | `/author/page_audit.html` | `blog.views.AuthorDetailView` | `blog/article_index.html` |
-| [归档](screenshots/archives.png) | `/archives.html` | `blog.views.ArchivesView` | `blog/article_archives.html` |
-| [友情链接](screenshots/links.png) | `/links.html` | `blog.views.LinkListView` | `blog/links_list.html` |
-| [搜索](screenshots/search.png) | `/search?q=需求` | 工厂函数包装 `blog.views.EsSearchView` | `search/search.html` |
-| [登录](screenshots/login.png) | `/login/` | `accounts.views.LoginView` | `account/login.html` |
-| [注册](screenshots/register.png) | `/register/` | `accounts.views.RegisterView` | `account/registration_form.html` |
-| [找回密码](screenshots/forget.png) | `/forget_password/` | `accounts.views.ForgetPasswordView` | `account/forget_password.html` |
-| [移动端菜单](screenshots/mobile-menu.png) | `/`，展开菜单 | `blog.views.IndexView` | `blog/article_index.html`，导航见 `share_layout/nav.html` |
+| 图号、页面与原始截图 | 页面用途及验证范围 | 实测 URL | 视图 | 实际渲染的主模板 |
+| --- | --- | --- | --- | --- |
+| [图01 首页](screenshots/home.png) | 展示最新文章摘要和分类、标签、搜索入口，帮助读者选择内容。 | `/` | `blog.views.IndexView` | `blog/article_index.html` |
+| [图02 分类](screenshots/category.png) | 按“需求与设计”筛选文章，便于浏览同一主题；本数据集显示 2 篇。 | `/category/xu-qiu-yu-she-ji.html` | `blog.views.CategoryDetailView` | `blog/article_index.html` |
+| [图03 标签](screenshots/tag.png) | 按“用户故事”标签筛选相关文章；本数据集显示 1 篇。 | `/tag/yong-hu-gu-shi.html` | `blog.views.TagDetailView` | `blog/article_index.html` |
+| [图04 详情](screenshots/article.png) | 阅读文章正文，查看分类、标签及评论登录入口，并返回列表或首页。 | `/article/2026/9/28/1.html` | `blog.views.ArticleDetailView` | `blog/article_detail.html` |
+| [图05 作者](screenshots/author.png) | 集中展示测试作者 page_audit 的 6 篇文章；本次通过地址直接访问。 | `/author/page_audit.html` | `blog.views.AuthorDetailView` | `blog/article_index.html` |
+| [图06 归档](screenshots/archives.png) | 按年份、月份组织文章，点击标题进入详情。 | `/archives.html` | `blog.views.ArchivesView` | `blog/article_archives.html` |
+| [图07 友情链接](screenshots/links.png) | 展示已启用的友链；本数据集为空列表，仅核验展示，不验证外链跳转。 | `/links.html` | `blog.views.LinkListView` | `blog/links_list.html` |
+| [图08 搜索](screenshots/search.png) | 接收关键词 q 并展示匹配文章及高亮；“需求”返回 1 张文章卡片。 | `/search?q=需求` | 工厂函数包装 `blog.views.EsSearchView` | `search/search.html` |
+| [图09 登录](screenshots/login.png) | 提供用户名、密码输入及注册、找回密码入口；仅验证展示与页面导航。 | `/login/` | `accounts.views.LoginView` | `account/login.html` |
+| [图10 注册](screenshots/register.png) | 提供注册信息填写界面及返回登录入口；未提交注册或验证邮件。 | `/register/` | `accounts.views.RegisterView` | `account/registration_form.html` |
+| [图11 找回密码](screenshots/forget.png) | 提供密码重置相关表单和返回入口；未请求验证码或执行密码重置。 | `/forget_password/` | `accounts.views.ForgetPasswordView` | `account/forget_password.html` |
+| [图12 移动端菜单](screenshots/mobile-menu.png) | 在窄屏展开分类导航，验证菜单可见并能进入分类列表。 | `/`，展开菜单 | `blog.views.IndexView` | `blog/article_index.html`，导航见 `share_layout/nav.html` |
 
 ### 关键源码标注
 
@@ -129,6 +143,8 @@
 
 </details>
 
+图号与截图文件一一对应；图01—图11为桌面页面，图12为 390 × 844 移动端菜单。图注中的路径为原实测路径，原图不作裁剪、遮挡或重绘；账号页截图只能证明界面展示，不能证明登录、注册或找回密码成功。
+
 已知边界：
 
 - 原模板引用 `/favicon.ico`，但当前基线服务返回 404。浏览器自动图标请求未出现在 Playwright 页面资源事件中，因此另用显式 HTTP GET 核验，结果保存在 `explicit_asset_probes`；`failed_local_resources` 只表示已采集的页面资源事件，不代表图标可用。本任务记录该缺失，不修改应用源码。
@@ -187,3 +203,33 @@ node doc/tools/render_page_maps.cjs
 - 页面入口与返回路径：使用第 3 节和两张导图；以 `browser-evidence.json` 区分实测入口与仅直接访问的页面。
 - 本次实际渲染的局部模板也保存在路由证据中。例如详情页出现 `blog/tags/breadcrumb.html`、`comments/tags/comment_list_modern.html` 和插件片段；是否属于 `include`、tag 渲染或继承，还需对照任务③的包图和源码，不能仅凭渲染列表推断。
 - 任务③输入来自汤宇晨的 [PR #10](https://github.com/cohesivepuma/zijin_soft_work/pull/10)。本任务提供其所需的页面证据，不代写任务④的逐页模板编写文档。
+
+## 7. 本次收尾核对与结项证据
+
+### 7.1 核对方法和结论
+
+2026-11-16 核对原 PR #14 的提交 `555cd988cf051ebe288fb7039c82a254e58356df`：PR 仍开放，目标为 `develop`，本次继续更新原 PR，合并由组长负责。
+
+- 资料完整性：截图索引与浏览器记录对应的 12 个 PNG 文件均在原 PR 内；复用原 draw.io 的 `reading-map`、`account-map` 两个页签及对应 PNG/SVG，没有生成替代截图或重复制图。
+- 映射一致性：逐项核对 11 条页面路径、HTTP 200 记录、实际主模板，以及源代码中的视图定义。搜索入口是工厂函数包装的 `EsSearchView`，保留运行时记录的 `haystack.views.search_view`，不误报为映射矛盾。
+- 跳转一致性：第 3 节的 18 条操作按顺序对应浏览器证据，均有 `passed: true`；点击类记录的源路径、href、目标路径与页面索引相符。桌面分类和移动端分类是两次独立操作，不能合并计数；作者页、友链页仅直接访问，不列为首页已验证入口。
+- 结果边界：11 个页面状态和 18 条跳转来自 2026-09-28 的真实测试。本次核对不构成 2026-11-16 的运行回归，也不能证明未来部署环境正常。保留 SQLite、favicon 404、外部徽章受限以及账号、分页、邮件和 OAuth 未验证的记录。
+- 文档可追溯性：检查相对链接、截图标注和源码行号引用；页面截图、路由 JSON、浏览器 JSON 和导图形成相互引用。文档中的 localhost 地址是复现入口，GitHub 不会托管运行这个 Django 服务。
+
+### 7.2 可直接用于结项展示的证据
+
+| 证据 | 推荐证明的成果 | 使用时应保留的说明 |
+| --- | --- | --- |
+| [图01：首页](screenshots/home.png) | 已运行项目，展示 6 篇主题文章和主要导航 | 原实测日期；SQLite；外部徽章未加载 |
+| [图02：分类](screenshots/category.png)、[图03：标签](screenshots/tag.png) | 按分类和标签展示 2 篇、1 篇文章 | 应与浏览器跳转记录共同证明筛选入口有效 |
+| [图04：详情](screenshots/article.png) | 文章正文、分类、标签及返回入口 | 日期与 ID 属于本地测试数据；不证明评论提交成功 |
+| [图06：归档](screenshots/archives.png)、[图08：搜索](screenshots/search.png) | 归档组织和关键词检索结果 | 搜索词为“需求”；跳转成功以 JSON 记录为准 |
+| [图12：移动端菜单](screenshots/mobile-menu.png) | 窄屏菜单展开状态及移动端导航 | 视口 390 × 844；跳转记录第 18 条 |
+| [图09：登录](screenshots/login.png)、[图10：注册](screenshots/register.png)、[图11：找回密码](screenshots/forget.png) | 账号界面展示与入口组织 | 仅展示证据，不能写为账号业务流程验证通过 |
+| [阅读跳转图](reading-map.png)、[账号跳转图](account-map.png) | 已分析页面之间的入口、去向和返回路径 | 这是导图导出，不是应用截图；可编辑源文件为 draw.io |
+
+图05作者页、图07友情链接页也可作补充截图，但应标明“直接访问”和“友链为空”，不作为完整站内入口或外链可用性的证明。推荐结项正文优先使用图01、图02/03、图04、图08、图12及阅读跳转图，其余放附录。
+
+### 7.3 个人贡献摘要（自评参考）
+
+我负责第 4 周任务②的界面分析与验证资料整理：（1）实际运行 DjangoBlog，采集覆盖 11 个代表性页面及移动端菜单的 12 张截图，保存原始路径与验证记录；（2）梳理 URL → 视图 → 模板对应关系，制作两页可编辑页面跳转导图，完成 18 条浏览器操作验证；（3）将材料整理为《界面设计说明书》，核对引用与证据，明确 SQLite 环境、favicon 缺失和未验证账号流程，为任务④和结项评审提供可追溯输入。相关成果见本说明书、[原始截图](screenshots/home.png)、[可编辑导图](page-navigation.drawio)、[验证记录](browser-evidence.json)及 [PR #14](https://github.com/cohesivepuma/zijin_soft_work/pull/14)。
