@@ -1,0 +1,164 @@
+Issue #6 / PR #12 — 2026-11-16 UTC
+Source under test: d886ca5 + develop a547e7a (merge 5147314)
+Ubuntu 26.04 aarch64; Python 3.14.4; Django 5.2.17; MySQL 8.4.13
+Sanitized excerpts from actual command output; startup plugin noise omitted.
+
+--- empty-database.log ---
+EMPTY DATABASE: 0 tables
+
+--- migrate.log ---
+Operations to perform:
+  Apply all migrations: accounts, admin, auth, blog, comments, contenttypes, oauth, servermanager, sessions, sites
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0001_initial... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying accounts.0001_initial... OK
+  Applying accounts.0002_alter_bloguser_options_remove_bloguser_created_time_and_more... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying blog.0001_initial... OK
+  Applying blog.0002_blogsettings_global_footer_and_more... OK
+  Applying blog.0003_blogsettings_comment_need_review... OK
+  Applying blog.0004_rename_analyticscode_blogsettings_analytics_code_and_more... OK
+  Applying blog.0005_alter_article_options_alter_category_options_and_more... OK
+  Applying blog.0006_alter_blogsettings_options... OK
+  Applying blog.0007_article_idx_type_status_pub_article_idx_status_views_and_more... OK
+  Applying blog.0008_blogsettings_color_scheme... OK
+  Applying comments.0001_initial... OK
+  Applying comments.0002_alter_comment_is_enable... OK
+  Applying comments.0003_alter_comment_options_remove_comment_created_time_and_more... OK
+  Applying comments.0004_comment_idx_art_parent_enable_comment_idx_enable_id... OK
+  Applying comments.0005_commentreaction... OK
+  Applying oauth.0001_initial... OK
+  Applying oauth.0002_alter_oauthconfig_options_alter_oauthuser_options_and_more... OK
+  Applying oauth.0003_alter_oauthuser_nickname... OK
+  Applying servermanager.0001_initial... OK
+  Applying servermanager.0002_alter_emailsendlog_options_and_more... OK
+  Applying sessions.0001_initial... OK
+  Applying sites.0001_initial... OK
+  Applying sites.0002_alter_domain_unique... OK
+
+--- migrations-plan.log ---
+[X]  contenttypes.0001_initial
+[X]  contenttypes.0002_remove_content_type_name
+[X]  auth.0001_initial
+[X]  auth.0002_alter_permission_name_max_length
+[X]  auth.0003_alter_user_email_max_length
+[X]  auth.0004_alter_user_username_opts
+[X]  auth.0005_alter_user_last_login_null
+[X]  auth.0006_require_contenttypes_0002
+[X]  auth.0007_alter_validators_add_error_messages
+[X]  auth.0008_alter_user_username_max_length
+[X]  auth.0009_alter_user_last_name_max_length
+[X]  auth.0010_alter_group_name_max_length
+[X]  auth.0011_update_proxy_permissions
+[X]  auth.0012_alter_user_first_name_max_length
+[X]  accounts.0001_initial
+[X]  accounts.0002_alter_bloguser_options_remove_bloguser_created_time_and_more
+[X]  admin.0001_initial
+[X]  admin.0002_logentry_remove_auto_add
+[X]  admin.0003_logentry_add_action_flag_choices
+[X]  blog.0001_initial
+[X]  blog.0002_blogsettings_global_footer_and_more
+[X]  blog.0003_blogsettings_comment_need_review
+[X]  blog.0004_rename_analyticscode_blogsettings_analytics_code_and_more
+[X]  blog.0005_alter_article_options_alter_category_options_and_more
+[X]  blog.0006_alter_blogsettings_options
+[X]  blog.0007_article_idx_type_status_pub_article_idx_status_views_and_more
+[X]  blog.0008_blogsettings_color_scheme
+[X]  comments.0001_initial
+[X]  comments.0002_alter_comment_is_enable
+[X]  comments.0003_alter_comment_options_remove_comment_created_time_and_more
+[X]  comments.0004_comment_idx_art_parent_enable_comment_idx_enable_id
+[X]  comments.0005_commentreaction
+[X]  oauth.0001_initial
+[X]  oauth.0002_alter_oauthconfig_options_alter_oauthuser_options_and_more
+[X]  oauth.0003_alter_oauthuser_nickname
+[X]  servermanager.0001_initial
+[X]  servermanager.0002_alter_emailsendlog_options_and_more
+[X]  sessions.0001_initial
+[X]  sites.0001_initial
+[X]  sites.0002_alter_domain_unique
+
+--- create-admin.log ---
+Superuser created successfully.
+
+--- import-first.log ---
+Building prefix dict from the default dictionary ...
+Dumping model to file cache /tmp/jieba.cache
+Loading model cost 0.631 seconds.
+Prefix dict has been built successfully.
+主题数据已同步：分类 3、标签 7、已发布文章 6；本次新建 3/7/6。
+
+--- import-repeat.log ---
+Building prefix dict from the default dictionary ...
+Loading model from cache /tmp/jieba.cache
+Loading model cost 0.700 seconds.
+Prefix dict has been built successfully.
+主题数据已同步：分类 3、标签 7、已发布文章 6；本次新建 0/0/0。
+
+--- ids-first.log ---
+{'Category': [1, 2, 3], 'Tag': [1, 2, 3, 4, 5, 6, 7], 'Article': [1, 2, 3, 4, 5, 6]}
+
+--- ids-repeat.log ---
+{'Category': [1, 2, 3], 'Tag': [1, 2, 3, 4, 5, 6, 7], 'Article': [1, 2, 3, 4, 5, 6]}
+
+--- theme-tests.log ---
+  Applying sites.0002_alter_domain_unique...test_local_opt_out_suppresses_notification_only (blog.test_theme_data.SpiderNotifySettingTests.test_local_opt_out_suppresses_notification_only) ... ok
+test_conflicting_author_rolls_back_the_whole_import (blog.test_theme_data.ThemeDataCommandTests.test_conflicting_author_rolls_back_the_whole_import) ... Building prefix dict from the default dictionary ...
+Loading model from cache /tmp/jieba.cache
+Loading model cost 0.668 seconds.
+Prefix dict has been built successfully.
+ok
+test_import_creates_published_content_once (blog.test_theme_data.ThemeDataCommandTests.test_import_creates_published_content_once) ... ok
+test_missing_author_leaves_database_unchanged (blog.test_theme_data.ThemeDataCommandTests.test_missing_author_leaves_database_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.275s
+
+OK
+Preserving test database for alias 'default' ('test_theme_issue6_20261116')...
+ OK
+System check identified no issues (0 silenced).
+
+--- check.log ---
+System check identified no issues (0 silenced).
+
+--- makemigrations-check.log ---
+No changes detected
+
+--- pages.log ---
+DB PASS: admin flags; 3 categories, 7 tags, 6 published articles, 12 tag links
+HTTP 200 LIST PASS / articles=6
+HTTP 200 LIST PASS /category/xu-qiu-yu-she-ji.html articles=2
+HTTP 200 LIST PASS /category/xie-zuo-yu-shi-xian.html articles=2
+HTTP 200 LIST PASS /category/ce-shi-yu-jiao-fu.html articles=2
+HTTP 200 LIST PASS /tag/gitxie-zuo.html articles=2
+HTTP 200 LIST PASS /tag/dai-ma-ping-shen.html articles=2
+HTTP 200 LIST PASS /tag/chi-xu-ji-cheng.html articles=2
+HTTP 200 LIST PASS /tag/shu-ju-jian-mo.html articles=1
+HTTP 200 LIST PASS /tag/yong-hu-gu-shi.html articles=1
+HTTP 200 LIST PASS /tag/zi-dong-hua-ce-shi.html articles=2
+HTTP 200 LIST PASS /tag/xu-qiu-ping-shen.html articles=2
+HTTP 200 DETAIL PASS /article/2026/11/16/1.html title and all body paragraphs
+HTTP 200 DETAIL PASS /article/2026/11/16/2.html title and all body paragraphs
+HTTP 200 DETAIL PASS /article/2026/11/16/3.html title and all body paragraphs
+HTTP 200 DETAIL PASS /article/2026/11/16/4.html title and all body paragraphs
+HTTP 200 DETAIL PASS /article/2026/11/16/5.html title and all body paragraphs
+HTTP 200 DETAIL PASS /article/2026/11/16/6.html title and all body paragraphs
+HTTP 200 ASSET PASS /static/blog/dist/css/main-O2BVLqTd.css
+HTTP 200 ASSET PASS /static/blog/dist/js/main-D8ugGE-1.js
+PASS: 17 theme pages and built CSS/JS

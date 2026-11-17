@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="870" viewBox="0 0 1700 870">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L9,5 L0,10" fill="#32618c"/></marker></defs>
+<rect width="1700" height="870" fill="#f8fafc"/>
+<text x="55" y="57" fill="#172b44" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" text-anchor="start" font-weight="600">DjangoBlog · 账号页面与验证边界</text>
+<text x="55" y="96" fill="#526579" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" text-anchor="start" font-weight="400">实线均为实际点击验证；表单认证、邮件和第三方 OAuth 不属于本次匿名页面验证</text>
+<polyline points="440,360 630,360" fill="none" stroke="#32618c" stroke-width="2.5" marker-end="url(#arrow)" stroke-linejoin="round"/>
+<rect x="491.0" y="324" width="88" height="29" rx="5" fill="#f8fafc"/>
+<text x="535" y="345" fill="#32618c" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="middle" font-weight="400">侧栏登录</text>
+<polyline points="630,410 440,410" fill="none" stroke="#32618c" stroke-width="2.5" marker-end="url(#arrow)" stroke-linejoin="round"/>
+<rect x="491.0" y="430" width="88" height="29" rx="5" fill="#f8fafc"/>
+<text x="535" y="451" fill="#32618c" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="middle" font-weight="400">返回首页</text>
+<polyline points="970,350 1060,350 1060,220 1190,220" fill="none" stroke="#32618c" stroke-width="2.5" marker-end="url(#arrow)" stroke-linejoin="round"/>
+<rect x="1005.0" y="134" width="190" height="29" rx="5" fill="#f8fafc"/>
+<text x="1100" y="155" fill="#32618c" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="middle" font-weight="400">创建账号（HTMX）</text>
+<polyline points="1390,280 1390,310 800,310 800,320" fill="none" stroke="#32618c" stroke-width="2.5" marker-end="url(#arrow)" stroke-linejoin="round"/>
+<rect x="1089.0" y="276" width="122" height="29" rx="5" fill="#f8fafc"/>
+<text x="1150" y="297" fill="#32618c" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="middle" font-weight="400">已有账号登录</text>
+<polyline points="970,400 1070,400 1070,575 1190,575" fill="none" stroke="#32618c" stroke-width="2.5" marker-end="url(#arrow)" stroke-linejoin="round"/>
+<rect x="1015.0" y="600" width="190" height="29" rx="5" fill="#f8fafc"/>
+<text x="1110" y="621" fill="#32618c" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="middle" font-weight="400">找回密码（HTMX）</text>
+<rect x="100" y="320" width="340" height="110" rx="14" fill="#e8f1fb" stroke="#9ab3cd" stroke-width="1.5"/>
+<text x="270.0" y="354" fill="#172b44" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" text-anchor="middle" font-weight="600">首页 /</text>
+<text x="270.0" y="383" fill="#526579" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" text-anchor="middle" font-weight="400">侧栏登录入口</text>
+<rect x="630" y="320" width="340" height="110" rx="14" fill="#e8f1fb" stroke="#9ab3cd" stroke-width="1.5"/>
+<text x="800.0" y="354" fill="#172b44" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" text-anchor="middle" font-weight="600">登录 /login/</text>
+<text x="800.0" y="383" fill="#526579" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" text-anchor="middle" font-weight="400">LoginView → account/login.html</text>
+<rect x="1190" y="170" width="390" height="110" rx="14" fill="#ffffff" stroke="#9ab3cd" stroke-width="1.5"/>
+<text x="1385.0" y="204" fill="#172b44" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" text-anchor="middle" font-weight="600">注册 /register/</text>
+<text x="1385.0" y="233" fill="#526579" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" text-anchor="middle" font-weight="400">RegisterView → registration_form.html</text>
+<rect x="1190" y="520" width="390" height="110" rx="14" fill="#ffffff" stroke="#9ab3cd" stroke-width="1.5"/>
+<text x="1385.0" y="554" fill="#172b44" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" text-anchor="middle" font-weight="600">找回密码 /forget_password/</text>
+<text x="1385.0" y="583" fill="#526579" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" text-anchor="middle" font-weight="400">ForgetPasswordView</text>
+<text x="55" y="784" fill="#526579" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="start" font-weight="400">登录、注册、找回密码页面均实际截图；为避免发送邮件，本次未提交注册或找回密码表单。</text>
+<text x="55" y="812" fill="#526579" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="start" font-weight="400">作者页 /author/page_audit.html 与友情链接页 /links.html 已直接访问；不假设首页存在通往它们的入口。</text>
+<text x="55" y="840" fill="#526579" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="start" font-weight="400">友情链接为空列表：复用任务①原始数据，不为截图添加虚构链接。完整路径和截图见 README.md。</text>
+</svg>

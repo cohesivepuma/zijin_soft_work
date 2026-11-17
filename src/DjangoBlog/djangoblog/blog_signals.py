@@ -83,7 +83,7 @@ def model_post_save_callback(
 
     # 搜索引擎通知
     if 'get_full_url' in dir(instance):
-        if not settings.TESTING:
+        if not settings.TESTING and not settings.DISABLE_SPIDER_NOTIFY:
             try:
                 notify_url = instance.get_full_url()
                 SpiderNotify.baidu_notify([notify_url])

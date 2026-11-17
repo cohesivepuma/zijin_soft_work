@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="960" viewBox="0 0 1800 960">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L9,5 L0,10" fill="#32618c"/></marker></defs>
+<rect width="1800" height="960" fill="#f8fafc"/>
+<text x="55" y="57" fill="#172b44" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" text-anchor="start" font-weight="600">DjangoBlog · 阅读与检索跳转</text>
+<text x="55" y="96" fill="#526579" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" text-anchor="start" font-weight="400">任务② / 田瑞淼 / 箭头表示已通过浏览器点击或表单提交验证的页面跳转</text>
+<polyline points="900,260 900,315 325,315 325,390" fill="none" stroke="#32618c" stroke-width="2.5" marker-end="url(#arrow)" stroke-linejoin="round"/>
+<rect x="281.0" y="342" width="88" height="29" rx="5" fill="#f8fafc"/>
+<text x="325" y="363" fill="#32618c" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="middle" font-weight="400">导航分类</text>
+<polyline points="325,500 325,570 900,570 900,650" fill="none" stroke="#32618c" stroke-width="2.5" marker-end="url(#arrow)" stroke-linejoin="round"/>
+<rect x="264.0" y="523" width="122" height="29" rx="5" fill="#f8fafc"/>
+<text x="325" y="544" fill="#32618c" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="middle" font-weight="400">点击文章标题</text>
+<polyline points="900,260 900,315 710,315 710,390" fill="none" stroke="#32618c" stroke-width="2.5" marker-end="url(#arrow)" stroke-linejoin="round"/>
+<rect x="623.5" y="342" width="173" height="29" rx="5" fill="#f8fafc"/>
+<text x="710" y="363" fill="#32618c" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="middle" font-weight="400">文章 / 侧栏标签</text>
+<polyline points="710,500 710,570 900,570 900,650" fill="none" stroke="#32618c" stroke-width="2.5" marker-end="url(#arrow)" stroke-linejoin="round"/>
+<rect x="649.0" y="523" width="122" height="29" rx="5" fill="#f8fafc"/>
+<text x="710" y="544" fill="#32618c" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="middle" font-weight="400">点击文章标题</text>
+<polyline points="900,260 900,315 1095,315 1095,390" fill="none" stroke="#32618c" stroke-width="2.5" marker-end="url(#arrow)" stroke-linejoin="round"/>
+<rect x="1051.0" y="342" width="88" height="29" rx="5" fill="#f8fafc"/>
+<text x="1095" y="363" fill="#32618c" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="middle" font-weight="400">导航归档</text>
+<polyline points="1095,500 1095,570 900,570 900,650" fill="none" stroke="#32618c" stroke-width="2.5" marker-end="url(#arrow)" stroke-linejoin="round"/>
+<rect x="1034.0" y="523" width="122" height="29" rx="5" fill="#f8fafc"/>
+<text x="1095" y="544" fill="#32618c" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="middle" font-weight="400">点击文章标题</text>
+<polyline points="900,260 900,315 1480,315 1480,390" fill="none" stroke="#32618c" stroke-width="2.5" marker-end="url(#arrow)" stroke-linejoin="round"/>
+<rect x="1393.5" y="342" width="173" height="29" rx="5" fill="#f8fafc"/>
+<text x="1480" y="363" fill="#32618c" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="middle" font-weight="400">搜索框提交 GET</text>
+<polyline points="1480,500 1480,570 900,570 900,650" fill="none" stroke="#32618c" stroke-width="2.5" marker-end="url(#arrow)" stroke-linejoin="round"/>
+<rect x="1419.0" y="523" width="122" height="29" rx="5" fill="#f8fafc"/>
+<text x="1480" y="544" fill="#32618c" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="middle" font-weight="400">点击文章标题</text>
+<polyline points="680,205 75,205 75,705 610,705" fill="none" stroke="#32618c" stroke-width="2.5" marker-end="url(#arrow)" stroke-linejoin="round"/>
+<rect x="219.0" y="670" width="122" height="29" rx="5" fill="#f8fafc"/>
+<text x="280" y="691" fill="#32618c" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="middle" font-weight="400">首页文章标题</text>
+<polyline points="1190,705 1735,705 1735,205 1120,205" fill="none" stroke="#32618c" stroke-width="2.5" marker-end="url(#arrow)" stroke-linejoin="round"/>
+<rect x="1365.0" y="670" width="190" height="29" rx="5" fill="#f8fafc"/>
+<text x="1460" y="691" fill="#32618c" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="middle" font-weight="400">点击站点标志返回首页</text>
+<rect x="680" y="150" width="440" height="110" rx="14" fill="#e8f1fb" stroke="#9ab3cd" stroke-width="1.5"/>
+<text x="900.0" y="184" fill="#172b44" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" text-anchor="middle" font-weight="600">首页 /</text>
+<text x="900.0" y="213" fill="#526579" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" text-anchor="middle" font-weight="400">IndexView → article_index.html</text>
+<rect x="160" y="390" width="330" height="110" rx="14" fill="#ffffff" stroke="#9ab3cd" stroke-width="1.5"/>
+<text x="325.0" y="424" fill="#172b44" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" text-anchor="middle" font-weight="600">分类列表</text>
+<text x="325.0" y="453" fill="#526579" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" text-anchor="middle" font-weight="400">/category/&lt;slug&gt;.html</text>
+<rect x="545" y="390" width="330" height="110" rx="14" fill="#ffffff" stroke="#9ab3cd" stroke-width="1.5"/>
+<text x="710.0" y="424" fill="#172b44" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" text-anchor="middle" font-weight="600">标签列表</text>
+<text x="710.0" y="453" fill="#526579" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" text-anchor="middle" font-weight="400">/tag/&lt;slug&gt;.html</text>
+<rect x="930" y="390" width="330" height="110" rx="14" fill="#ffffff" stroke="#9ab3cd" stroke-width="1.5"/>
+<text x="1095.0" y="424" fill="#172b44" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" text-anchor="middle" font-weight="600">归档</text>
+<text x="1095.0" y="453" fill="#526579" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" text-anchor="middle" font-weight="400">/archives.html</text>
+<rect x="1315" y="390" width="330" height="110" rx="14" fill="#ffffff" stroke="#9ab3cd" stroke-width="1.5"/>
+<text x="1480.0" y="424" fill="#172b44" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" text-anchor="middle" font-weight="600">搜索结果</text>
+<text x="1480.0" y="453" fill="#526579" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" text-anchor="middle" font-weight="400">/search?q=需求</text>
+<rect x="610" y="650" width="580" height="110" rx="14" fill="#e8f1fb" stroke="#9ab3cd" stroke-width="1.5"/>
+<text x="900.0" y="684" fill="#172b44" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" text-anchor="middle" font-weight="600">文章详情</text>
+<text x="900.0" y="713" fill="#526579" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" text-anchor="middle" font-weight="400">/article/&lt;year&gt;/&lt;month&gt;/&lt;day&gt;/&lt;id&gt;.html</text>
+<text x="900.0" y="742" fill="#526579" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" text-anchor="middle" font-weight="400">ArticleDetailView → article_detail.html</text>
+<text x="55" y="874" fill="#526579" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="start" font-weight="400">列表 → 详情：分类、标签、归档、搜索结果均使用实际文章 URL；详情页还可返回分类和标签（见验证清单）。</text>
+<text x="55" y="902" fill="#526579" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="start" font-weight="400">首页的移动端菜单 → 分类已验证；六篇主题数据不足十篇，因此未出现分页控件，未宣称分页点击已验证。</text>
+<text x="55" y="930" fill="#526579" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="start" font-weight="400">底层依据：blog/urls.py、blog/views.py、templates/；完整证据见 route-evidence.json 与 browser-evidence.json。</text>
+</svg>
