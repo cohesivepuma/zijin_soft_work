@@ -4,6 +4,17 @@
 >
 > 适用分支：`zyx_branch`。编写依据：`blog/views.py`、`accounts/views.py`、`comments/views.py`、`oauth/views.py`、各 `urls.py`、`templates/**`、各应用 `templatetags/**`。
 
+### 输入依据与引用
+
+本文档的 URL → 视图 → 模板映射、跳转关系与包依赖均对照以下小组交付物与实际源码逐一核对，可逐条追溯：
+
+| 输入 | 交付物（合并后路径） | 引用 |
+|---|---|---|
+| 任务② 界面截图与跳转导图 | `doc/page-navigation/README.md`（界面设计说明书）、`doc/page-navigation/screenshots/*.png`（12 张实测截图）、`doc/page-navigation/page-navigation.drawio`（可编辑跳转导图，含 `reading-map` / `account-map` 两页签）及 `reading-map.png/svg`、`account-map.png/svg` | [PR #14](https://github.com/cohesivepuma/zijin_soft_work/pull/14) |
+| 任务③ 模板包图与关系清单 | `doc/DjangoBlog-template-relations.md`（21 条包级关系；12 处 extends、10 处 include、67 处 load 逐条清单）、`doc/DjangoBlog-template-packages.drawio` / `.png` / `.svg`（可编辑 UML 包图） | [PR #10](https://github.com/cohesivepuma/zijin_soft_work/pull/10) |
+
+> 截至本文更新，PR #14 与 PR #10 仍开放未合并，合并前请通过上方 PR 链接查看对应文件，合并后文件即落在表中路径。本文与任务③清单口径一致：`{% load %}` 只表示「导入依赖」不写成继承，也不把「已注册但当前模板未调用」的 tag 画成渲染关系。
+
 ---
 
 ## 1. 模板整体架构
@@ -94,11 +105,13 @@ share_layout/base_account.html
 ### 3.2 文章列表（分类 / 标签 / 作者）
 三个 URL 共用同一模板 `article_index.html`，靠 `page_type` 区分标题区。
 
-| 页面 | URL | 视图 |
-|---|---|---|
-| 分类 | `/category/<category_name>.html`（+ `/page/`） | `CategoryDetailView` |
-| 标签 | `/tag/<tag_name>.html`（+ `/page/`） | `TagDetailView` |
-| 作者 | `/author/<author_name>.html`（+ `/page/`） | `AuthorDetailView` |
+| 页面 | URL（第 1 页） | URL（分页，`<page>` 为页码） | 视图 |
+|---|---|---|---|
+| 分类 | `/category/<category_name>.html` | `/category/<category_name>/<page>.html` | `CategoryDetailView` |
+| 标签 | `/tag/<tag_name>.html` | `/tag/<tag_name>/<page>.html` | `TagDetailView` |
+| 作者 | `/author/<author_name>.html` | `/author/<author_name>/<page>.html` | `AuthorDetailView` |
+
+> 分类 / 标签 / 作者的分页 URL 使用 `/<page>.html`（带 `.html` 后缀），与首页分页 `/page/<page>/`（无后缀）不同。分页链接由 `blog_tags.load_pagination_info`（inclusion tag）按 `page_type` 反向解析生成：分类 → `blog:category_detail_page`、标签 → `blog:tag_detail_page`、作者 → `blog:author_detail_page`（见 `blog/templatetags/blog_tags.py`）。分类 / 标签分页段取 `slug`，作者分页段取 `username`。
 
 - 模板 / extends / block / 片段 / tag 与首页一致。
 - 区别：`page_type` 分别为「分类目录归档 / 分类标签归档 / 作者文章归档」，标题区据此显示不同文案；`tag_name` 为分类名 / 标签名 / 作者名。
@@ -315,7 +328,8 @@ share_layout/base_account.html
 
 **说明**：
 - 这里用到了 `{% url 'blog:author_detail' author_name=... %}` 反向解析作者页路由（对应 `blog/urls.py` 中 `name='author_detail'`），是模板编写中「路由解耦」的标准做法。
-- `article.author.username` 来自 `ArticleDetailView` 的上下文对象 `article`（`Article` 模型）。
+- `article.author.username` 来自 `ArticleDetailView` 的上下文对象 `article`（`Article` 模型，`author` 是 `settings.AUTH_USER_MODEL` 外键）。`author_detail` 路由参数名 `author_name` 与 `AuthorDetailView` 的 `author__username` 过滤一致，因此该链接渲染为 `/author/<username>.html`（作者归档第一页）。
+- 本示例已对照 `templates/blog/article_detail.html` 实际 meta 区核对：原片段使用 `{{ article.category.get_absolute_url }}`、`{{ article.pub_time|date:"Y-m-d" }}`、`{{ article.views }}`、`{{ article.comment_set.count }}` 等上下文变量，按上文在分类链接后插入作者链接即可复现。
 - 若希望「列表页的文章卡片」也显示作者，同理修改 inclusion tag 模板 `blog/tags/article_info.html` 的 meta 区即可。
 
 ---
