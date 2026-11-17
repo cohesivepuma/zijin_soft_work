@@ -1,0 +1,138 @@
+DjangoBlog 五项PR验收与整合复测
+验收日期 2026-11-17（Asia/Shanghai）
+验收提交 85bb65b4e9118ac4391660de1d95180bdc23cbb1
+平台 macOS arm64 / Python 3.12.6 / Django 5.2.17 / MySQL 9.5.0
+独立临时 MySQL 数据目录与 Unix socket，数据库 softwork_acceptance，测试库 test_softwork_acceptance。
+验收 PR #12、#14、#10、#16、#18 已合入 develop。
+预验收在空库完成40项迁移，首次导入3/7/6，第二次0/0/0。
+
+模板产物回归
+...
+----------------------------------------------------------------------
+Ran 3 tests in 10.296s
+
+OK
+
+MySQL主题导入测试
+[CF Plugin] CLOUDFLARE_ZONE_ID not configured
+[CF Plugin] Plugin disabled due to invalid configuration
+Using existing test database for alias 'default' ('test_softwork_acceptance')...
+test_local_opt_out_suppresses_notification_only (blog.test_theme_data.SpiderNotifySettingTests.test_local_opt_out_suppresses_notification_only) ... ok
+test_conflicting_author_rolls_back_the_whole_import (blog.test_theme_data.ThemeDataCommandTests.test_conflicting_author_rolls_back_the_whole_import) ... Building prefix dict from the default dictionary ...
+Building prefix dict from the default dictionary ...
+Loading model from cache /var/folders/xm/kxc7zlfd6gldmdb6pggzxsdc0000gn/T/jieba.cache
+Loading model from cache /var/folders/xm/kxc7zlfd6gldmdb6pggzxsdc0000gn/T/jieba.cache
+Loading model cost 0.393 seconds.
+Loading model cost 0.393 seconds.
+Prefix dict has been built successfully.
+Prefix dict has been built successfully.
+ok
+test_import_creates_published_content_once (blog.test_theme_data.ThemeDataCommandTests.test_import_creates_published_content_once) ... ok
+test_missing_author_leaves_database_unchanged (blog.test_theme_data.ThemeDataCommandTests.test_missing_author_leaves_database_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.577s
+
+OK
+Preserving test database for alias 'default' ('test_softwork_acceptance')...
+Found 4 test(s).
+Operations to perform:
+  Synchronize unmigrated apps: compressor, djangoblog, haystack, mdeditor, messages, sitemaps, staticfiles
+  Apply all migrations: accounts, admin, auth, blog, comments, contenttypes, oauth, servermanager, sessions, sites
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+  No migrations to apply.
+System check identified no issues (0 silenced).
+
+Django系统检查
+[CF Plugin] CLOUDFLARE_ZONE_ID not configured
+[CF Plugin] Plugin disabled due to invalid configuration
+System check identified no issues (0 silenced).
+
+迁移一致性
+[CF Plugin] CLOUDFLARE_ZONE_ID not configured
+[CF Plugin] Plugin disabled due to invalid configuration
+No changes detected
+
+Python依赖
+Using Python 3.12.6 environment at: /private/tmp/softwork-acceptance-20261117/venv
+Checked 81 packages in 22ms
+All installed packages are compatible
+
+17页HTTP验收
+[CF Plugin] CLOUDFLARE_ZONE_ID not configured
+[CF Plugin] Plugin disabled due to invalid configuration
+19 objects imported automatically (use -v 2 for details).
+
+DB PASS: admin flags; 3 categories, 7 tags, 6 published articles, 12 tag links
+HTTP 200 LIST PASS / articles=6
+HTTP 200 LIST PASS /category/xu-qiu-yu-she-ji.html articles=2
+HTTP 200 LIST PASS /category/xie-zuo-yu-shi-xian.html articles=2
+HTTP 200 LIST PASS /category/ce-shi-yu-jiao-fu.html articles=2
+HTTP 200 LIST PASS /tag/gitxie-zuo.html articles=2
+HTTP 200 LIST PASS /tag/dai-ma-ping-shen.html articles=2
+HTTP 200 LIST PASS /tag/chi-xu-ji-cheng.html articles=2
+HTTP 200 LIST PASS /tag/shu-ju-jian-mo.html articles=1
+HTTP 200 LIST PASS /tag/yong-hu-gu-shi.html articles=1
+HTTP 200 LIST PASS /tag/zi-dong-hua-ce-shi.html articles=2
+HTTP 200 LIST PASS /tag/xu-qiu-ping-shen.html articles=2
+HTTP 200 DETAIL PASS /article/2026/11/17/1.html title and all body paragraphs
+HTTP 200 DETAIL PASS /article/2026/11/17/2.html title and all body paragraphs
+HTTP 200 DETAIL PASS /article/2026/11/17/3.html title and all body paragraphs
+HTTP 200 DETAIL PASS /article/2026/11/17/4.html title and all body paragraphs
+HTTP 200 DETAIL PASS /article/2026/11/17/5.html title and all body paragraphs
+HTTP 200 DETAIL PASS /article/2026/11/17/6.html title and all body paragraphs
+HTTP 200 ASSET PASS /static/blog/dist/css/main-O2BVLqTd.css
+HTTP 200 ASSET PASS /static/blog/dist/js/main-D8ugGE-1.js
+PASS: 17 theme pages and built CSS/JS
+
+11页模板及路由验收
+[CF Plugin] CLOUDFLARE_ZONE_ID not configured
+[CF Plugin] Plugin disabled due to invalid configuration
+Building prefix dict from the default dictionary ...
+Building prefix dict from the default dictionary ...
+Loading model from cache /var/folders/xm/kxc7zlfd6gldmdb6pggzxsdc0000gn/T/jieba.cache
+Loading model from cache /var/folders/xm/kxc7zlfd6gldmdb6pggzxsdc0000gn/T/jieba.cache
+Loading model cost 0.381 seconds.
+Loading model cost 0.381 seconds.
+Prefix dict has been built successfully.
+Prefix dict has been built successfully.
+19 objects imported automatically (use -v 2 for details).
+
+PASS: 11 representative pages, template-guide author example, 3 pagination URL reversals
+
+浏览器导航
+{
+  "screenshots": 12,
+  "transitions": 18,
+  "failedResources": [],
+  "errors": []
+}
+
+前端构建
+> djangoblog-frontend@1.0.0 build
+> vite build
+
+vite v6.4.3 building for production...
+transforming...
+✓ 16 modules transformed.
+node_modules/htmx.org/dist/htmx.esm.js (870:13): Use of eval in "node_modules/htmx.org/dist/htmx.esm.js" is strongly discouraged as it poses security risks and may cause issues with minification.
+rendering chunks...
+computing gzip size...
+../blog/static/blog/dist/.vite/manifest.json      0.18 kB │ gzip:  0.13 kB
+../blog/static/blog/dist/css/main-O2BVLqTd.css  142.85 kB │ gzip: 19.48 kB
+../blog/static/blog/dist/js/main-D8ugGE-1.js    174.10 kB │ gzip: 51.78 kB
+✓ built in 2.51s
+
+浏览器 157.0.8103.79
+18 条跳转全部通过，12 张截图保留在本次运行目录。
+显式 favicon 请求返回 404，作为上游已有缺陷保留。
+账号页面展示与页面间跳转已检查；注册提交、邮件验证、OAuth 和生产部署未纳入本次测试。
+此前数据初始化文档记录的前端依赖审计告警保留，未执行依赖升级。
+
+自评报告按原模板填写并完成9页渲染检查，正文宋体/Times New Roman 12pt，表格保留模板10.5pt。
+原模板SHA256 c6e666a856143da98d419c31705b7c8bf85a044bb02b009527f4fdfa7fd8b534。
+除document.xml与其证据链接关系外，模板包的其他成员保持原字节；10张表的列网格、边框、单元格属性及唯一节的页面几何均核对保留。
+封面未知信息、角色、周投入、工时、会议与签名留待本人填写；泛读报告、独立质量维护报告、演示视频及部分过程截图的缺口如实列出。
