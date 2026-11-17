@@ -1,0 +1,333 @@
+{
+  "date": "2026-11-17",
+  "timezone": "Asia/Shanghai",
+  "commit": "85bb65b4e9118ac4391660de1d95180bdc23cbb1",
+  "browser": "157.0.8103.79",
+  "transitions": [
+    {
+      "from": "home",
+      "to": "category",
+      "label": "桌面导航分类",
+      "source": "/",
+      "href": "/category/xu-qiu-yu-she-ji.html",
+      "destination": "/category/xu-qiu-yu-she-ji.html",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "home",
+      "to": "tag",
+      "label": "文章标签 / 侧栏标签",
+      "source": "/",
+      "href": "/tag/yong-hu-gu-shi.html",
+      "destination": "/tag/yong-hu-gu-shi.html",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "home",
+      "to": "article",
+      "label": "文章标题",
+      "source": "/",
+      "href": "/article/2026/11/17/1.html",
+      "destination": "/article/2026/11/17/1.html",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "category",
+      "to": "article",
+      "label": "分类列表标题",
+      "source": "/category/xu-qiu-yu-she-ji.html",
+      "href": "/article/2026/11/17/1.html",
+      "destination": "/article/2026/11/17/1.html",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "tag",
+      "to": "article",
+      "label": "标签列表标题",
+      "source": "/tag/yong-hu-gu-shi.html",
+      "href": "/article/2026/11/17/1.html",
+      "destination": "/article/2026/11/17/1.html",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "home",
+      "to": "archives",
+      "label": "导航归档",
+      "source": "/",
+      "href": "/archives.html",
+      "destination": "/archives.html",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "archives",
+      "to": "article",
+      "label": "归档中的文章标题",
+      "source": "/archives.html",
+      "href": "/article/2026/11/17/1.html",
+      "destination": "/article/2026/11/17/1.html",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "article",
+      "to": "category",
+      "label": "详情分类",
+      "source": "/article/2026/11/17/1.html",
+      "href": "/category/xu-qiu-yu-she-ji.html",
+      "destination": "/category/xu-qiu-yu-she-ji.html",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "article",
+      "to": "tag",
+      "label": "详情标签",
+      "source": "/article/2026/11/17/1.html",
+      "href": "/tag/yong-hu-gu-shi.html",
+      "destination": "/tag/yong-hu-gu-shi.html",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "article",
+      "to": "home",
+      "label": "站点标志返回首页",
+      "source": "/article/2026/11/17/1.html",
+      "href": "/",
+      "destination": "/",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "home",
+      "to": "login",
+      "label": "侧栏登录入口",
+      "source": "/",
+      "href": "/login/",
+      "destination": "/login/",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "login",
+      "to": "register",
+      "label": "创建账号",
+      "source": "/login/",
+      "href": "/register/",
+      "destination": "/register/",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "register",
+      "to": "login",
+      "label": "已有账号登录",
+      "source": "/register/",
+      "href": "/login/",
+      "destination": "/login/",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "login",
+      "to": "forget",
+      "label": "找回密码",
+      "source": "/login/",
+      "href": "/forget_password/",
+      "destination": "/forget_password/",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "login",
+      "to": "home",
+      "label": "返回首页",
+      "source": "/login/",
+      "href": "/",
+      "destination": "/",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "home",
+      "to": "search",
+      "label": "搜索框输入需求并回车",
+      "destination": "/search?q=需求",
+      "method": "GET form submit",
+      "passed": true
+    },
+    {
+      "from": "search",
+      "to": "article",
+      "label": "搜索结果标题",
+      "destination": "/article/2026/11/17/1.html",
+      "method": "browser click",
+      "passed": true
+    },
+    {
+      "from": "home",
+      "to": "category",
+      "label": "移动端展开菜单后点击分类",
+      "destination": "/category/xu-qiu-yu-she-ji.html",
+      "viewport": "390 × 844",
+      "method": "browser click",
+      "passed": true
+    }
+  ],
+  "browser_errors": [],
+  "failed_local_resources": [],
+  "favicon": [
+    {
+      "path": "/favicon.ico",
+      "status": 404,
+      "checked_at": "2026-11-17T15:57:45.447Z",
+      "method": "explicit HTTP GET"
+    }
+  ],
+  "routes": [
+    {
+      "path": "/",
+      "status": 200,
+      "templates": [
+        "blog/article_index.html",
+        "share_layout/base.html",
+        "plugins/css_includes.html",
+        "share_layout/nav.html",
+        "blog/tags/article_info.html",
+        "blog/tags/sidebar.html",
+        "share_layout/footer.html",
+        "plugins/js_includes.html"
+      ]
+    },
+    {
+      "path": "/category/xu-qiu-yu-she-ji.html",
+      "status": 200,
+      "templates": [
+        "blog/article_index.html",
+        "share_layout/base.html",
+        "plugins/css_includes.html",
+        "share_layout/nav.html",
+        "blog/tags/article_info.html",
+        "blog/tags/sidebar.html",
+        "share_layout/footer.html",
+        "plugins/js_includes.html"
+      ]
+    },
+    {
+      "path": "/tag/yong-hu-gu-shi.html",
+      "status": 200,
+      "templates": [
+        "blog/article_index.html",
+        "share_layout/base.html",
+        "plugins/css_includes.html",
+        "share_layout/nav.html",
+        "blog/tags/article_info.html",
+        "blog/tags/sidebar.html",
+        "share_layout/footer.html",
+        "plugins/js_includes.html"
+      ]
+    },
+    {
+      "path": "/article/2026/11/17/1.html",
+      "status": 200,
+      "templates": [
+        "blog/article_detail.html",
+        "share_layout/base.html",
+        "plugins/css_includes.html",
+        "share_layout/nav.html",
+        "blog/tags/breadcrumb.html",
+        "plugins/article_recommendation/bottom_widget.html",
+        "comments/tags/comment_list_modern.html",
+        "oauth/oauth_applications.html",
+        "blog/tags/sidebar.html",
+        "share_layout/footer.html",
+        "plugins/js_includes.html"
+      ]
+    },
+    {
+      "path": "/author/theme_admin.html",
+      "status": 200,
+      "templates": [
+        "blog/article_index.html",
+        "share_layout/base.html",
+        "plugins/css_includes.html",
+        "share_layout/nav.html",
+        "blog/tags/article_info.html",
+        "blog/tags/sidebar.html",
+        "share_layout/footer.html",
+        "plugins/js_includes.html"
+      ]
+    },
+    {
+      "path": "/archives.html",
+      "status": 200,
+      "templates": [
+        "blog/article_archives.html",
+        "share_layout/base.html",
+        "plugins/css_includes.html",
+        "share_layout/nav.html",
+        "blog/tags/sidebar.html",
+        "share_layout/footer.html",
+        "plugins/js_includes.html"
+      ]
+    },
+    {
+      "path": "/links.html",
+      "status": 200,
+      "templates": [
+        "blog/links_list.html",
+        "share_layout/base.html",
+        "plugins/css_includes.html",
+        "share_layout/nav.html",
+        "blog/tags/sidebar.html",
+        "share_layout/footer.html",
+        "plugins/js_includes.html"
+      ]
+    },
+    {
+      "path": "/search?q=需求",
+      "status": 200,
+      "templates": [
+        "search/search.html",
+        "share_layout/base.html",
+        "plugins/css_includes.html",
+        "share_layout/nav.html",
+        "blog/tags/article_info.html",
+        "blog/tags/sidebar.html",
+        "share_layout/footer.html",
+        "plugins/js_includes.html"
+      ]
+    },
+    {
+      "path": "/login/",
+      "status": 200,
+      "templates": [
+        "account/login.html",
+        "share_layout/base_account.html",
+        "oauth/oauth_applications.html"
+      ]
+    },
+    {
+      "path": "/register/",
+      "status": 200,
+      "templates": [
+        "account/registration_form.html",
+        "share_layout/base_account.html"
+      ]
+    },
+    {
+      "path": "/forget_password/",
+      "status": 200,
+      "templates": [
+        "account/forget_password.html",
+        "share_layout/base_account.html"
+      ]
+    }
+  ]
+}
